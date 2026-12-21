@@ -1,0 +1,372 @@
+{
+  "model": "gemma-4-26b-a4b-it",
+  "n_holdout": 40,
+  "grounding_pass_rate": 1.0,
+  "accepted_adaption_outputs": 40,
+  "mean_key_fact_coverage": 1.0,
+  "mean_latency_s": 2.7505559265613555,
+  "mean_words": 100.2,
+  "rows": [
+    {
+      "id": "brief-2000",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.6916239261627197,
+      "words": 121
+    },
+    {
+      "id": "brief-2001",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1520307064056396,
+      "words": 110
+    },
+    {
+      "id": "brief-2002",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 5.6983397006988525,
+      "words": 112
+    },
+    {
+      "id": "brief-2003",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.3797495365142822,
+      "words": 117
+    },
+    {
+      "id": "brief-2004",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1039433479309082,
+      "words": 104
+    },
+    {
+      "id": "brief-2005",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1206259727478027,
+      "words": 105
+    },
+    {
+      "id": "brief-2006",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 0.8092811107635498,
+      "words": 69
+    },
+    {
+      "id": "brief-2007",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.26072359085083,
+      "words": 116
+    },
+    {
+      "id": "brief-2008",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 0.7933149337768555,
+      "words": 69
+    },
+    {
+      "id": "brief-2009",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1930246353149414,
+      "words": 105
+    },
+    {
+      "id": "brief-2010",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 0.7241907119750977,
+      "words": 69
+    },
+    {
+      "id": "brief-2011",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.2980284690856934,
+      "words": 116
+    },
+    {
+      "id": "brief-2012",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.039156436920166,
+      "words": 103
+    },
+    {
+      "id": "brief-2013",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 0.7127602100372314,
+      "words": 67
+    },
+    {
+      "id": "brief-2014",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 0.7337849140167236,
+      "words": 66
+    },
+    {
+      "id": "brief-2015",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.2705285549163818,
+      "words": 117
+    },
+    {
+      "id": "brief-2016",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 0.6485838890075684,
+      "words": 64
+    },
+    {
+      "id": "brief-2017",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.3105335235595703,
+      "words": 119
+    },
+    {
+      "id": "brief-2018",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1402966976165771,
+      "words": 105
+    },
+    {
+      "id": "brief-2019",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1236960887908936,
+      "words": 107
+    },
+    {
+      "id": "brief-2020",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.242471694946289,
+      "words": 109
+    },
+    {
+      "id": "brief-2021",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.212677001953125,
+      "words": 108
+    },
+    {
+      "id": "brief-2022",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.2073585987091064,
+      "words": 104
+    },
+    {
+      "id": "brief-2023",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.0798413753509521,
+      "words": 104
+    },
+    {
+      "id": "brief-2024",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 61.73534417152405,
+      "words": 112
+    },
+    {
+      "id": "brief-2025",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 0.7736940383911133,
+      "words": 76
+    },
+    {
+      "id": "brief-2026",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1958849430084229,
+      "words": 102
+    },
+    {
+      "id": "brief-2027",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.2319908142089844,
+      "words": 113
+    },
+    {
+      "id": "brief-2028",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1690378189086914,
+      "words": 102
+    },
+    {
+      "id": "brief-2029",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 0.9778997898101807,
+      "words": 85
+    },
+    {
+      "id": "brief-2030",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.126223087310791,
+      "words": 94
+    },
+    {
+      "id": "brief-2031",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1305174827575684,
+      "words": 102
+    },
+    {
+      "id": "brief-2032",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 0.7363638877868652,
+      "words": 68
+    },
+    {
+      "id": "brief-2033",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.2195701599121094,
+      "words": 104
+    },
+    {
+      "id": "brief-2034",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.3622000217437744,
+      "words": 119
+    },
+    {
+      "id": "brief-2035",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1256158351898193,
+      "words": 101
+    },
+    {
+      "id": "brief-2036",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.2824044227600098,
+      "words": 111
+    },
+    {
+      "id": "brief-2037",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.4271504878997803,
+      "words": 116
+    },
+    {
+      "id": "brief-2038",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.1792657375335693,
+      "words": 91
+    },
+    {
+      "id": "brief-2039",
+      "source": "adaption:gemma-4-26b-a4b-it",
+      "grounded": true,
+      "unsupported": [],
+      "key_facts_covered": 1.0,
+      "latency_s": 1.4025087356567383,
+      "words": 126
+    }
+  ],
+  "note": "holdout incidents (seeds 2000+) were never uploaded to Adaption"
+}

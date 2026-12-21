@@ -1,0 +1,48 @@
+{
+  "path": "data/raw/worldcover",
+  "aoi_lonlat_bounds": [
+    76.61051947013495,
+    11.370902674523293,
+    76.6694922103343,
+    11.429086324138758
+  ],
+  "files": [
+    {
+      "file": "data/raw/worldcover/ESA_WorldCover_10m_2021_v200_N09E075_Map_clip.tif",
+      "size_mb": 0.99,
+      "suffix": ".tif",
+      "files": [
+        {
+          "file": "ESA_WorldCover_10m_2021_v200_N09E075_Map_clip.tif",
+          "crs": "EPSG:4326",
+          "res": [
+            8.333333333333333e-05,
+            8.333333333333333e-05
+          ],
+          "size": [
+            3600,
+            3600
+          ],
+          "bounds": [
+            76.55,
+            11.25,
+            76.85,
+            11.55
+          ],
+          "dtype": "uint8",
+          "nodata": 0.0,
+          "overlaps_aoi": true
+        }
+      ],
+      "kind": "raster"
+    }
+  ],
+  "decision_checklist": [
+    "1. Read the committee instruction word for word: integrate, validate, or our choice? Note the time.",
+    "2. Does it have labels (fire masks, detections, burned area)? Only labelled data can validate a model.",
+    "3. Does it overlap our AOI or training data in space/time? Overlap -> cannot count as independent validation.",
+    "4. Environmental layers (terrain, fuel, weather) -> INTEGRATE: python scripts/hour12_integrate.py <file> --layer <name>",
+    "5. Labelled spread data at 1 km/daily (NDWS-like) -> VALIDATE frozen model: python scripts/hour12_validate.py <folder>",
+    "6. Never train, tune or pick thresholds on data used for independent validation."
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "dataset_id": "44891dd4-3559-4948-ad24-07f1f95b456f",
+  "rows_ingested": 240,
+  "estimate": {
+    "run_id": null,
+    "dataset_id": null,
+    "estimated_minutes": 13.0,
+    "estimated_credits_consumed": 3.0,
+    "estimate": true,
+    "blueprint": null,
+    "multimodal_pricing_applied": false,
+    "credit_multiplier": null,
+    "estimatedMinutes": 13,
+    "estimatedCreditsConsumed": 3,
+    "multimodalPricingApplied": false
+  },
+  "run": {
+    "run_id": "dataset-197e3d77-7c94-400b-900f-ac4a5c544f08-1797681328058",
+    "dataset_id": "197e3d77-7c94-400b-900f-ac4a5c544f08",
+    "estimated_minutes": 13.0,
+    "estimated_credits_consumed": 3.0,
+    "estimate": false,
+    "blueprint": null,
+    "multimodal_pricing_applied": false,
+    "credit_multiplier": null,
+    "estimatedMinutes": 13,
+    "estimatedCreditsConsumed": 3,
+    "multimodalPricingApplied": false
+  },
+  "final_status": {
+    "dataset_id": "44891dd4-3559-4948-ad24-07f1f95b456f",
+    "status": "succeeded",
+    "row_count": 240,
+    "progress": {
+      "percent": 100,
+      "processed_rows": 240,
+      "total_rows": 240
+    },
+    "error_data": null
+  },
+  "adapted_rows": 240,
+  "evaluation": {
+    "dataset_id": "44891dd4-3559-4948-ad24-07f1f95b456f",
+    "status": "succeeded",
+    "quality": {
+      "grade_before": "A",
+      "grade_after": "A",
+      "score_before": 9.0,
+      "score_after": 9.5,
+      "percentile_after": 33.0,
+      "improvement_percent": 5.6
+    },
+    "raw_results": {
+      "gains": {
+        "overall_percentage_gain": 1.61,
+        "message_quality_absolute_gain": 0.11,
+        "message_quality_percentage_gain": 1.2,
+        "completion_quality_absolute_gain": 0.19,
+        "completion_quality_percentage_gain": 1.9
+      },
+      "columns": {
+        "enhanced_prompt": "original_prompt",
+        "original_prompt": "original_prompt",
+        "enhanced_completion": "final_completion",
+        "original_completion": "original_completion"
+      },
+      "metrics": {
+        "timings": {
+          "data_loading": 0.3932421207427979,
+          "enhanced_quality": 2.325173854827881,
+          "original_quality": 2.369287729263306
+        },
+        "timestamp": "2026-12-19T12:10:52.660011+00:00",
+        "row_counts": {
+          "input": 100
+        },
+        "eval_status": "completed",
+        "config_source": "s3://proteus-prod-datasets/output/dataset-197e3d77-7c94-400b-900f-ac4a5c544f08-1797681328058.lance",
+        "reference_lance_path": "s3://proteus-prod-datasets/reference-datasets/numi_dataset_diagnosis.lance",
+        "quality_percentile_after": {
+          "quality_grade": "A",
+          "quality_score": 9.5,
+          "percentile_score": 33,
+          "message_quality_percentile": 28.9,
+          "dataset_avg_message_quality": 8.99,
+          "completion_quality_percentile": 37,
+          "dataset_avg_completion_quality": 9.98,
+          "reference_mean_message_quality": 8.36,
+          "reference_mean_completion_quality": 9.38
+        },
+        "quality_percentile_before": {
+          "quality_grade": "A",
+          "quality_score": 9.3,
+          "percentile_score": 33,
+          "message_quality_percentile": 28.9,
+          "dataset_avg_message_quality": 8.88,
+          "completion_quality_percentile": 37,
+          "dataset_avg_completion_quality": 9.79,
+          "reference_mean_message_quality": 8.36,
+          "reference_mean_completion_quality": 9.38
+        }
+      },
+      "summary": {
+        "message_quality": {
+          "after": 8.99,
+          "before": 8.88,
+          "gains_percentage": 1.2,
+          "percentile_after": 28.9,
+          "percentile_before": 28.9
+        },
+        "completion_quality": {
+          "after": 9.98,
+          "before": 9.79,
+          "gains_percentage": 1.9,
+          "percentile_after": 37,
+          "percentile_before": 37
+        }
+      },
+      "input_path": "s3://proteus-prod-datasets/output/dataset-197e3d77-7c94-400b-900f-ac4a5c544f08-1797681328058.lance",
+      "eval_status": "completed",
+      "quality_after": {
+        "max_message_quality": 9,
+        "min_message_quality": 8,
+        "std_message_quality": 0.1,
+        "max_completion_quality": 10,
+        "median_message_quality": 9,
+        "min_completion_quality": 9,
+        "std_completion_quality": 0.14,
+        "average_message_quality": 8.99,
+        "median_completion_quality": 10,
+        "average_completion_quality": 9.98
+      },
+      "quality_before": {
+        "max_message_quality": 9,
+        "min_message_quality": 8,
+        "std_message_quality": 0.33,
+        "max_completion_quality": 10,
+        "median_message_quality": 9,
+        "min_completion_quality": 8,
+        "std_completion_quality": 0.46,
+        "average_message_quality": 8.88,
+        "median_completion_quality": 10,
+        "average_completion_quality": 9.79
+      }
+    }
+  }
+}

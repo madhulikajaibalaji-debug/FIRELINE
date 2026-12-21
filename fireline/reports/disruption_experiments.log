@@ -1,0 +1,4 @@
+baseline additional affected adapted-original: -11.6 [-24.53666666666667, -0.3650000000000091] p= 0.12174131562501622 better/worse 11 7 replan ms {'median': 9.453879000034249, 'max': 17.80046800013224, 'mean': 10.07775790001233}
+dynamic additional affected adapted-original: -29.2 [-65.96833333333333, 0.04249999999994998] p= 0.010434226021046412 better/worse 24 6 replan ms {'median': 14.682657000093968, 'max': 32.57698400011577, 'mean': 16.51145246668572}
+resource_optimised additional affected adapted-original: -61.3 [-121.49583333333334, -16.131666666666675] p= 0.000997317350571958 better/worse 24 6 replan ms {'median': 2180.4438034999976, 'max': 8080.869696999798, 'mean': 3066.213312333321}
+runtime 161 s

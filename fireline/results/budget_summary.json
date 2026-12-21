@@ -1,0 +1,887 @@
+{
+ "n_scenarios": 30,
+ "fleets": [
+  {
+   "crew": 1,
+   "engine": 0,
+   "helicopter": 0
+  },
+  {
+   "crew": 2,
+   "engine": 0,
+   "helicopter": 0
+  },
+  {
+   "crew": 2,
+   "engine": 1,
+   "helicopter": 0
+  },
+  {
+   "crew": 3,
+   "engine": 1,
+   "helicopter": 0
+  },
+  {
+   "crew": 3,
+   "engine": 2,
+   "helicopter": 0
+  },
+  {
+   "crew": 3,
+   "engine": 2,
+   "helicopter": 1
+  }
+ ],
+ "equal_budget": {
+  "1C/0E/0H": {
+   "budget_cost": 1.0,
+   "means": {
+    "baseline": {
+     "affected_ha": 371.6333333333333,
+     "protected_ha": 0.43333333333333335,
+     "water_l": 0.0,
+     "units_deployed": 0.6333333333333333,
+     "travel_km": 2.924074793838621,
+     "agent_active_h": 2.3666666666666667,
+     "containment_time_min_censored": 480.0
+    },
+    "dynamic": {
+     "affected_ha": 370.43333333333334,
+     "protected_ha": 1.0666666666666667,
+     "water_l": 0.0,
+     "units_deployed": 0.6333333333333333,
+     "travel_km": 3.0279800367561336,
+     "agent_active_h": 2.577777777777777,
+     "containment_time_min_censored": 480.0
+    }
+   },
+   "paired_dynamic_minus_baseline": {
+    "affected_ha": {
+     "mean_diff": -1.2,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -2.1341666666666668,
+      -0.4666666666666667
+     ],
+     "better": 9,
+     "worse": 0,
+     "ties": 21,
+     "wilcoxon_p": 0.00390625,
+     "direction": "lower is better"
+    },
+    "protected_ha": {
+     "mean_diff": 0.6333333333333333,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.13250000000000003,
+      1.4
+     ],
+     "better": 6,
+     "worse": 0,
+     "ties": 24,
+     "wilcoxon_p": 0.03125,
+     "direction": "higher is better"
+    },
+    "water_l": {
+     "mean_diff": 0.0,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "ties": 30,
+     "wilcoxon_p": NaN,
+     "direction": "lower is better"
+    },
+    "units_deployed": {
+     "mean_diff": 0.0,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "ties": 30,
+     "wilcoxon_p": NaN,
+     "direction": "lower is better"
+    },
+    "travel_km": {
+     "mean_diff": 0.10390524291751267,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -0.09715821903206968,
+      0.3210634619495824
+     ],
+     "better": 7,
+     "worse": 9,
+     "ties": 14,
+     "wilcoxon_p": 0.3257891629860271,
+     "direction": "lower is better"
+    },
+    "agent_active_h": {
+     "mean_diff": 0.2111111111111111,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.016666666666666607,
+      0.42777777777777776
+     ],
+     "better": 5,
+     "worse": 8,
+     "ties": 17,
+     "wilcoxon_p": 0.09375,
+     "direction": "lower is better"
+    },
+    "containment_time_min_censored": {
+     "mean_diff": 0.0,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "ties": 30,
+     "wilcoxon_p": NaN,
+     "direction": "lower is better"
+    }
+   }
+  },
+  "2C/0E/0H": {
+   "budget_cost": 2.0,
+   "means": {
+    "baseline": {
+     "affected_ha": 370.8,
+     "protected_ha": 1.2666666666666666,
+     "water_l": 0.0,
+     "units_deployed": 1.1333333333333333,
+     "travel_km": 4.048755168153977,
+     "agent_active_h": 3.4055555555555563,
+     "containment_time_min_censored": 480.0
+    },
+    "dynamic": {
+     "affected_ha": 366.53333333333336,
+     "protected_ha": 3.7,
+     "water_l": 0.0,
+     "units_deployed": 1.2333333333333334,
+     "travel_km": 4.137611348985617,
+     "agent_active_h": 4.183333333333334,
+     "containment_time_min_censored": 476.6666666666667
+    }
+   },
+   "paired_dynamic_minus_baseline": {
+    "affected_ha": {
+     "mean_diff": -4.266666666666667,
+     "median_diff": -2.0,
+     "ci95_mean_diff": [
+      -7.433333333333334,
+      -1.9
+     ],
+     "better": 16,
+     "worse": 0,
+     "ties": 14,
+     "wilcoxon_p": 0.00042246757669391977,
+     "direction": "lower is better"
+    },
+    "protected_ha": {
+     "mean_diff": 2.433333333333333,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.7325,
+      4.633333333333334
+     ],
+     "better": 11,
+     "worse": 0,
+     "ties": 19,
+     "wilcoxon_p": 0.0009765625,
+     "direction": "higher is better"
+    },
+    "water_l": {
+     "mean_diff": 0.0,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "ties": 30,
+     "wilcoxon_p": NaN,
+     "direction": "lower is better"
+    },
+    "units_deployed": {
+     "mean_diff": 0.1,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.0,
+      0.23333333333333334
+     ],
+     "better": 0,
+     "worse": 3,
+     "ties": 27,
+     "wilcoxon_p": NaN,
+     "direction": "lower is better"
+    },
+    "travel_km": {
+     "mean_diff": 0.0888561808316411,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -0.2345212660777867,
+      0.3986776994411217
+     ],
+     "better": 9,
+     "worse": 11,
+     "ties": 10,
+     "wilcoxon_p": 0.39049158819249985,
+     "direction": "lower is better"
+    },
+    "agent_active_h": {
+     "mean_diff": 0.7777777777777779,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.3388888888888891,
+      1.222222222222222
+     ],
+     "better": 4,
+     "worse": 14,
+     "ties": 12,
+     "wilcoxon_p": 0.0037742038605135175,
+     "direction": "lower is better"
+    },
+    "containment_time_min_censored": {
+     "mean_diff": -3.3333333333333335,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -10.0,
+      0.0
+     ],
+     "better": 1,
+     "worse": 0,
+     "ties": 29,
+     "wilcoxon_p": NaN,
+     "direction": "lower is better"
+    }
+   }
+  },
+  "2C/1E/0H": {
+   "budget_cost": 4.0,
+   "means": {
+    "baseline": {
+     "affected_ha": 333.9,
+     "protected_ha": 38.2,
+     "water_l": 6283.333333333333,
+     "units_deployed": 1.9333333333333333,
+     "travel_km": 34.56106552754708,
+     "agent_active_h": 6.555555555555556,
+     "containment_time_min_censored": 471.3333333333333
+    },
+    "dynamic": {
+     "affected_ha": 322.8333333333333,
+     "protected_ha": 47.266666666666666,
+     "water_l": 5650.0,
+     "units_deployed": 2.1666666666666665,
+     "travel_km": 34.41222891192879,
+     "agent_active_h": 7.694444444444445,
+     "containment_time_min_censored": 461.6666666666667
+    }
+   },
+   "paired_dynamic_minus_baseline": {
+    "affected_ha": {
+     "mean_diff": -11.066666666666666,
+     "median_diff": -9.5,
+     "ci95_mean_diff": [
+      -20.0675,
+      -1.2991666666666712
+     ],
+     "better": 20,
+     "worse": 9,
+     "ties": 1,
+     "wilcoxon_p": 0.010374262567202244,
+     "direction": "lower is better"
+    },
+    "protected_ha": {
+     "mean_diff": 9.066666666666666,
+     "median_diff": 9.0,
+     "ci95_mean_diff": [
+      -0.6666666666666666,
+      17.533333333333335
+     ],
+     "better": 20,
+     "worse": 10,
+     "ties": 0,
+     "wilcoxon_p": 0.020624141970538707,
+     "direction": "higher is better"
+    },
+    "water_l": {
+     "mean_diff": -633.3333333333334,
+     "median_diff": -500.0,
+     "ci95_mean_diff": [
+      -1133.3333333333333,
+      -233.33333333333334
+     ],
+     "better": 18,
+     "worse": 3,
+     "ties": 9,
+     "wilcoxon_p": 0.004556647279568485,
+     "direction": "lower is better"
+    },
+    "units_deployed": {
+     "mean_diff": 0.23333333333333334,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.06666666666666667,
+      0.43333333333333335
+     ],
+     "better": 1,
+     "worse": 7,
+     "ties": 22,
+     "wilcoxon_p": 0.0625,
+     "direction": "lower is better"
+    },
+    "travel_km": {
+     "mean_diff": -0.14883661561828396,
+     "median_diff": 0.18083451097434633,
+     "ci95_mean_diff": [
+      -2.5897684501992524,
+      1.9717970885887857
+     ],
+     "better": 15,
+     "worse": 15,
+     "ties": 0,
+     "wilcoxon_p": 1.0,
+     "direction": "lower is better"
+    },
+    "agent_active_h": {
+     "mean_diff": 1.1388888888888888,
+     "median_diff": 0.75,
+     "ci95_mean_diff": [
+      0.45555555555555577,
+      1.8445833333333328
+     ],
+     "better": 4,
+     "worse": 23,
+     "ties": 3,
+     "wilcoxon_p": 0.0017866046764255438,
+     "direction": "lower is better"
+    },
+    "containment_time_min_censored": {
+     "mean_diff": -9.666666666666666,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -41.34166666666667,
+      9.333333333333334
+     ],
+     "better": 1,
+     "worse": 3,
+     "ties": 26,
+     "wilcoxon_p": NaN,
+     "direction": "lower is better"
+    }
+   }
+  },
+  "3C/1E/0H": {
+   "budget_cost": 5.0,
+   "means": {
+    "baseline": {
+     "affected_ha": 335.1333333333333,
+     "protected_ha": 36.96666666666667,
+     "water_l": 6100.0,
+     "units_deployed": 2.1666666666666665,
+     "travel_km": 38.21838879858042,
+     "agent_active_h": 6.9722222222222205,
+     "containment_time_min_censored": 471.3333333333333
+    },
+    "dynamic": {
+     "affected_ha": 322.3333333333333,
+     "protected_ha": 46.86666666666667,
+     "water_l": 5483.333333333333,
+     "units_deployed": 2.566666666666667,
+     "travel_km": 38.136579501403304,
+     "agent_active_h": 8.56111111111111,
+     "containment_time_min_censored": 454.6666666666667
+    }
+   },
+   "paired_dynamic_minus_baseline": {
+    "affected_ha": {
+     "mean_diff": -12.8,
+     "median_diff": -9.0,
+     "ci95_mean_diff": [
+      -21.935,
+      -4.0
+     ],
+     "better": 20,
+     "worse": 9,
+     "ties": 1,
+     "wilcoxon_p": 0.013661072016339195,
+     "direction": "lower is better"
+    },
+    "protected_ha": {
+     "mean_diff": 9.9,
+     "median_diff": 8.0,
+     "ci95_mean_diff": [
+      1.6333333333333333,
+      18.2
+     ],
+     "better": 19,
+     "worse": 10,
+     "ties": 1,
+     "wilcoxon_p": 0.020648041120645035,
+     "direction": "higher is better"
+    },
+    "water_l": {
+     "mean_diff": -616.6666666666666,
+     "median_diff": -500.0,
+     "ci95_mean_diff": [
+      -1100.0,
+      -216.66666666666666
+     ],
+     "better": 18,
+     "worse": 4,
+     "ties": 8,
+     "wilcoxon_p": 0.006786550376781277,
+     "direction": "lower is better"
+    },
+    "units_deployed": {
+     "mean_diff": 0.4,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.1,
+      0.7
+     ],
+     "better": 2,
+     "worse": 12,
+     "ties": 16,
+     "wilcoxon_p": 0.023473041346869474,
+     "direction": "lower is better"
+    },
+    "travel_km": {
+     "mean_diff": -0.08180929717711045,
+     "median_diff": 0.8176650165008645,
+     "ci95_mean_diff": [
+      -2.790211406263955,
+      2.3158196969258817
+     ],
+     "better": 14,
+     "worse": 16,
+     "ties": 0,
+     "wilcoxon_p": 0.9676735773682594,
+     "direction": "lower is better"
+    },
+    "agent_active_h": {
+     "mean_diff": 1.588888888888889,
+     "median_diff": 0.8333333333333333,
+     "ci95_mean_diff": [
+      0.5555555555555557,
+      2.583472222222222
+     ],
+     "better": 5,
+     "worse": 24,
+     "ties": 1,
+     "wilcoxon_p": 0.0015910583361341878,
+     "direction": "lower is better"
+    },
+    "containment_time_min_censored": {
+     "mean_diff": -16.666666666666668,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -51.00833333333333,
+      4.666666666666667
+     ],
+     "better": 3,
+     "worse": 1,
+     "ties": 26,
+     "wilcoxon_p": NaN,
+     "direction": "lower is better"
+    }
+   }
+  },
+  "3C/2E/0H": {
+   "budget_cost": 7.0,
+   "means": {
+    "baseline": {
+     "affected_ha": 306.2,
+     "protected_ha": 65.86666666666666,
+     "water_l": 9300.0,
+     "units_deployed": 3.033333333333333,
+     "travel_km": 57.48094891015702,
+     "agent_active_h": 9.355555555555554,
+     "containment_time_min_censored": 395.6666666666667
+    },
+    "dynamic": {
+     "affected_ha": 280.06666666666666,
+     "protected_ha": 89.66666666666667,
+     "water_l": 9133.333333333334,
+     "units_deployed": 3.2,
+     "travel_km": 57.00972975479763,
+     "agent_active_h": 10.361111111111112,
+     "containment_time_min_censored": 398.0
+    }
+   },
+   "paired_dynamic_minus_baseline": {
+    "affected_ha": {
+     "mean_diff": -26.133333333333333,
+     "median_diff": -19.5,
+     "ci95_mean_diff": [
+      -37.73416666666667,
+      -16.56500000000001
+     ],
+     "better": 22,
+     "worse": 6,
+     "ties": 2,
+     "wilcoxon_p": 0.00010262915359368342,
+     "direction": "lower is better"
+    },
+    "protected_ha": {
+     "mean_diff": 23.8,
+     "median_diff": 16.5,
+     "ci95_mean_diff": [
+      14.333333333333334,
+      35.3
+     ],
+     "better": 22,
+     "worse": 7,
+     "ties": 1,
+     "wilcoxon_p": 0.0001467975655302383,
+     "direction": "higher is better"
+    },
+    "water_l": {
+     "mean_diff": -166.66666666666666,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -683.3333333333334,
+      333.3333333333333
+     ],
+     "better": 13,
+     "worse": 12,
+     "ties": 5,
+     "wilcoxon_p": 0.6254677052354434,
+     "direction": "lower is better"
+    },
+    "units_deployed": {
+     "mean_diff": 0.16666666666666666,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -0.10083333333333329,
+      0.43416666666666215
+     ],
+     "better": 4,
+     "worse": 8,
+     "ties": 18,
+     "wilcoxon_p": 0.37841796875,
+     "direction": "lower is better"
+    },
+    "travel_km": {
+     "mean_diff": -0.4712191553593867,
+     "median_diff": -0.2455716979101341,
+     "ci95_mean_diff": [
+      -4.304621760334601,
+      3.482708771544451
+     ],
+     "better": 17,
+     "worse": 13,
+     "ties": 0,
+     "wilcoxon_p": 0.761065473780036,
+     "direction": "lower is better"
+    },
+    "agent_active_h": {
+     "mean_diff": 1.0055555555555553,
+     "median_diff": 0.3333333333333337,
+     "ci95_mean_diff": [
+      0.11097222222222215,
+      1.9166666666666663
+     ],
+     "better": 9,
+     "worse": 18,
+     "ties": 3,
+     "wilcoxon_p": 0.021749258616212314,
+     "direction": "lower is better"
+    },
+    "containment_time_min_censored": {
+     "mean_diff": 2.3333333333333335,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -4.666666666666667,
+      9.333333333333334
+     ],
+     "better": 3,
+     "worse": 4,
+     "ties": 23,
+     "wilcoxon_p": 0.640625,
+     "direction": "lower is better"
+    }
+   }
+  },
+  "3C/2E/1H": {
+   "budget_cost": 12.0,
+   "means": {
+    "baseline": {
+     "affected_ha": 161.86666666666667,
+     "protected_ha": 200.56666666666666,
+     "water_l": 8166.666666666667,
+     "units_deployed": 3.3,
+     "travel_km": 49.783745380618,
+     "agent_active_h": 5.527777777777778,
+     "containment_time_min_censored": 207.0
+    },
+    "dynamic": {
+     "affected_ha": 135.1,
+     "protected_ha": 223.66666666666666,
+     "water_l": 8216.666666666666,
+     "units_deployed": 3.7,
+     "travel_km": 52.95090803592033,
+     "agent_active_h": 6.5777777777777775,
+     "containment_time_min_censored": 192.66666666666666
+    }
+   },
+   "paired_dynamic_minus_baseline": {
+    "affected_ha": {
+     "mean_diff": -26.766666666666666,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -60.505,
+      1.8683333333333243
+     ],
+     "better": 13,
+     "worse": 2,
+     "ties": 15,
+     "wilcoxon_p": 0.013449833688945485,
+     "direction": "lower is better"
+    },
+    "protected_ha": {
+     "mean_diff": 23.1,
+     "median_diff": -0.5,
+     "ci95_mean_diff": [
+      -4.969166666666666,
+      55.63833333333331
+     ],
+     "better": 12,
+     "worse": 15,
+     "ties": 3,
+     "wilcoxon_p": 0.5233390023223844,
+     "direction": "higher is better"
+    },
+    "water_l": {
+     "mean_diff": 50.0,
+     "median_diff": 250.0,
+     "ci95_mean_diff": [
+      -1066.6666666666667,
+      883.7499999999977
+     ],
+     "better": 6,
+     "worse": 15,
+     "ties": 9,
+     "wilcoxon_p": 0.2085516534475318,
+     "direction": "lower is better"
+    },
+    "units_deployed": {
+     "mean_diff": 0.4,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      0.16666666666666666,
+      0.6333333333333333
+     ],
+     "better": 0,
+     "worse": 9,
+     "ties": 21,
+     "wilcoxon_p": 0.00390625,
+     "direction": "lower is better"
+    },
+    "travel_km": {
+     "mean_diff": 3.1671626553023313,
+     "median_diff": 3.51918534839435,
+     "ci95_mean_diff": [
+      -5.204469653089893,
+      9.377117753869113
+     ],
+     "better": 7,
+     "worse": 22,
+     "ties": 1,
+     "wilcoxon_p": 0.000368364155292511,
+     "direction": "lower is better"
+    },
+    "agent_active_h": {
+     "mean_diff": 1.05,
+     "median_diff": 0.5833333333333333,
+     "ci95_mean_diff": [
+      0.1663888888888889,
+      2.0726388888888865
+     ],
+     "better": 5,
+     "worse": 16,
+     "ties": 9,
+     "wilcoxon_p": 0.022757216530140175,
+     "direction": "lower is better"
+    },
+    "containment_time_min_censored": {
+     "mean_diff": -14.333333333333334,
+     "median_diff": 0.0,
+     "ci95_mean_diff": [
+      -39.333333333333336,
+      1.0
+     ],
+     "better": 5,
+     "worse": 2,
+     "ties": 23,
+     "wilcoxon_p": 0.21875,
+     "direction": "lower is better"
+    }
+   }
+  }
+ },
+ "pareto": {
+  "baseline": [
+   {
+    "fleet_id": 0,
+    "budget_cost": 1.0,
+    "protected_ha": 0.43333333333333335,
+    "affected_ha": 371.6333333333333,
+    "water_l": 0.0
+   },
+   {
+    "fleet_id": 1,
+    "budget_cost": 2.0,
+    "protected_ha": 1.2666666666666666,
+    "affected_ha": 370.8,
+    "water_l": 0.0
+   },
+   {
+    "fleet_id": 2,
+    "budget_cost": 4.0,
+    "protected_ha": 38.2,
+    "affected_ha": 333.9,
+    "water_l": 6283.333333333333
+   },
+   {
+    "fleet_id": 3,
+    "budget_cost": 5.0,
+    "protected_ha": 36.96666666666667,
+    "affected_ha": 335.1333333333333,
+    "water_l": 6100.0
+   },
+   {
+    "fleet_id": 4,
+    "budget_cost": 7.0,
+    "protected_ha": 65.86666666666666,
+    "affected_ha": 306.2,
+    "water_l": 9300.0
+   },
+   {
+    "fleet_id": 5,
+    "budget_cost": 12.0,
+    "protected_ha": 200.56666666666666,
+    "affected_ha": 161.86666666666667,
+    "water_l": 8166.666666666667
+   }
+  ],
+  "dynamic": [
+   {
+    "fleet_id": 0,
+    "budget_cost": 1.0,
+    "protected_ha": 1.0666666666666667,
+    "affected_ha": 370.43333333333334,
+    "water_l": 0.0
+   },
+   {
+    "fleet_id": 1,
+    "budget_cost": 2.0,
+    "protected_ha": 3.7,
+    "affected_ha": 366.53333333333336,
+    "water_l": 0.0
+   },
+   {
+    "fleet_id": 2,
+    "budget_cost": 4.0,
+    "protected_ha": 47.266666666666666,
+    "affected_ha": 322.8333333333333,
+    "water_l": 5650.0
+   },
+   {
+    "fleet_id": 3,
+    "budget_cost": 5.0,
+    "protected_ha": 46.86666666666667,
+    "affected_ha": 322.3333333333333,
+    "water_l": 5483.333333333333
+   },
+   {
+    "fleet_id": 4,
+    "budget_cost": 7.0,
+    "protected_ha": 89.66666666666667,
+    "affected_ha": 280.06666666666666,
+    "water_l": 9133.333333333334
+   },
+   {
+    "fleet_id": 5,
+    "budget_cost": 12.0,
+    "protected_ha": 223.66666666666666,
+    "affected_ha": 135.1,
+    "water_l": 8216.666666666666
+   }
+  ]
+ },
+ "by_condition": {
+  "wind_class": [
+   {
+    "wind_class": "moderate (<7 m/s)",
+    "affected_ha|baseline": 22.9,
+    "affected_ha|dynamic": 8.2,
+    "protected_ha|baseline": 172.8,
+    "protected_ha|dynamic": 186.9
+   },
+   {
+    "wind_class": "strong (>=7 m/s)",
+    "affected_ha|baseline": 320.6,
+    "affected_ha|dynamic": 280.1,
+    "protected_ha|baseline": 232.4,
+    "protected_ha|dynamic": 265.7
+   }
+  ],
+  "ignition_fuel": [
+   {
+    "ignition_fuel": "crop",
+    "affected_ha|baseline": 147.1,
+    "affected_ha|dynamic": 122.9,
+    "protected_ha|baseline": 140.4,
+    "protected_ha|dynamic": 158.7
+   },
+   {
+    "ignition_fuel": "grass",
+    "affected_ha|baseline": 433.9,
+    "affected_ha|dynamic": 378.3,
+    "protected_ha|baseline": 228.7,
+    "protected_ha|dynamic": 276.4
+   },
+   {
+    "ignition_fuel": "tree",
+    "affected_ha|baseline": 49.3,
+    "affected_ha|dynamic": 34.1,
+    "protected_ha|baseline": 214.6,
+    "protected_ha|dynamic": 229.0
+   }
+  ]
+ },
+ "equal_protection_target": {
+  "target": "80% of the protected area L1 reaches with the full fleet (per scenario)",
+  "scenarios_target_reached": {
+   "baseline": 30,
+   "dynamic": 29
+  },
+  "mean_min_cost": {
+   "baseline": 10.862068965517242,
+   "dynamic": 10.172413793103448
+  },
+  "paired_cost_dynamic_minus_baseline": {
+   "mean": -0.6896551724137931,
+   "ci95": [
+    -1.3793103448275863,
+    -0.1724137931034483
+   ],
+   "cheaper": 4,
+   "dearer": 0,
+   "same": 25,
+   "wilcoxon_p": NaN
+  }
+ },
+ "runtime_s": 74.31097078323364
+}

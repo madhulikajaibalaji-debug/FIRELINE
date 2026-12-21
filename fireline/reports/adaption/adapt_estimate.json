@@ -1,0 +1,17 @@
+{
+  "dataset_id": "5e8baff3-c889-49f0-829b-9bb9b3977cd7",
+  "rows_ingested": 240,
+  "estimate": {
+    "run_id": null,
+    "dataset_id": null,
+    "estimated_minutes": 13.0,
+    "estimated_credits_consumed": 3.0,
+    "estimate": true,
+    "blueprint": null,
+    "multimodal_pricing_applied": false,
+    "credit_multiplier": null,
+    "estimatedMinutes": 13,
+    "estimatedCreditsConsumed": 3,
+    "multimodalPricingApplied": false
+  }
+}

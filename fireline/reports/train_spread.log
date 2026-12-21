@@ -1,0 +1,48 @@
+loaded: train 14979 samples -> 8600258 px, eval 1877 -> 7500385 px, test 1689 -> 6727699 px, 28s
+LR done {'pr_auc_average_precision': 0.22360641162301648, 'roc_auc': 0.9039378252197923, 'threshold': 0.1575414389371872, 'precision': 0.27525143986933726, 'recall': 0.45563315981074576, 'f1': 0.3431832695476651, 'iou': 0.2071341164293839, 'dice': 0.3431832695476651, 'predicted_to_observed_area_ratio': 1.6553343373136806, 'n_pixels': 6727699, 'n_fire_pixels': 84331}
+Training until validation scores don't improve for 60 rounds
+[50]	valid_0's average_precision: 0.183493
+[100]	valid_0's average_precision: 0.183192
+Early stopping, best iteration is:
+[40]	valid_0's average_precision: 0.184373
+{
+ "persistence": {
+  "pr_auc_average_precision": 0.1065479686008568,
+  "roc_auc": 0.6332696080701654,
+  "threshold": 0.5,
+  "precision": 0.3571949874998059,
+  "recall": 0.27277039285671933,
+  "f1": 0.3093256236132589,
+  "iou": 0.18295990519140679,
+  "dice": 0.3093256236132589,
+  "predicted_to_observed_area_ratio": 0.7636456344641946,
+  "n_pixels": 6727699,
+  "n_fire_pixels": 84331
+ },
+ "logistic_regression": {
+  "pr_auc_average_precision": 0.22360641162301648,
+  "roc_auc": 0.9039378252197923,
+  "threshold": 0.1575414389371872,
+  "precision": 0.27525143986933726,
+  "recall": 0.45563315981074576,
+  "f1": 0.3431832695476651,
+  "iou": 0.2071341164293839,
+  "dice": 0.3431832695476651,
+  "predicted_to_observed_area_ratio": 1.6553343373136806,
+  "n_pixels": 6727699,
+  "n_fire_pixels": 84331
+ },
+ "lightgbm": {
+  "pr_auc_average_precision": 0.24873872042471284,
+  "roc_auc": 0.8960661238560108,
+  "threshold": 0.11266461983856782,
+  "precision": 0.23883159626988482,
+  "recall": 0.5162870118936097,
+  "f1": 0.3265861809016956,
+  "iou": 0.1951616373514066,
+  "dice": 0.3265861809016956,
+  "predicted_to_observed_area_ratio": 2.1617198894831082,
+  "n_pixels": 6727699,
+  "n_fire_pixels": 84331
+ }
+}

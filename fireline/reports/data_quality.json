@@ -1,0 +1,99 @@
+{
+  "elevation": {
+    "adapter": "raster",
+    "files": [
+      "/home/user/fireline/data/raw/dem/Copernicus_DSM_COG_10_N11_00_E076_00_DEM_clip.tif"
+    ],
+    "checks": {
+      "aoi_overlap": true,
+      "missing_before": 0,
+      "out_of_range": 0,
+      "missing_after": 0
+    },
+    "inspect": {
+      "files": [
+        {
+          "file": "Copernicus_DSM_COG_10_N11_00_E076_00_DEM_clip.tif",
+          "crs": "EPSG:4326",
+          "res": [
+            0.0002777777777777778,
+            0.0002777777777777778
+          ],
+          "size": [
+            1080,
+            1080
+          ],
+          "bounds": [
+            76.54986111111111,
+            11.25013888888889,
+            76.84986111111111,
+            11.55013888888889
+          ],
+          "dtype": "float32",
+          "nodata": null,
+          "overlaps_aoi": true
+        }
+      ]
+    }
+  },
+  "landcover": {
+    "adapter": "raster",
+    "files": [
+      "/home/user/fireline/data/raw/worldcover/ESA_WorldCover_10m_2021_v200_N09E075_Map_clip.tif"
+    ],
+    "checks": {
+      "aoi_overlap": true,
+      "missing_before": 0,
+      "out_of_range": 0,
+      "missing_after": 0
+    },
+    "inspect": {
+      "files": [
+        {
+          "file": "ESA_WorldCover_10m_2021_v200_N09E075_Map_clip.tif",
+          "crs": "EPSG:4326",
+          "res": [
+            8.333333333333333e-05,
+            8.333333333333333e-05
+          ],
+          "size": [
+            3600,
+            3600
+          ],
+          "bounds": [
+            76.55,
+            11.25,
+            76.85,
+            11.55
+          ],
+          "dtype": "uint8",
+          "nodata": 0.0,
+          "overlaps_aoi": true
+        }
+      ]
+    }
+  },
+  "summary": {
+    "grid_shape": [
+      64,
+      64
+    ],
+    "cell_m": 100.0,
+    "epsg": 32643,
+    "elevation_range_m": [
+      2006.5184427799286,
+      2422.845042951208
+    ],
+    "slope_mean_deg": 9.20087962088515,
+    "slope_max_deg": 28.27606443206209,
+    "landcover_cells": {
+      "10": 2801,
+      "30": 692,
+      "40": 472,
+      "50": 29,
+      "80": 102
+    },
+    "burnable_fraction": 0.968017578125,
+    "built_up_cells": 29
+  }
+}

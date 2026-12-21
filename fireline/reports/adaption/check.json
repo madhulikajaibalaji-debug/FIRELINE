@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it",
+    "glm-5.3-flash",
+    "glm-5.2",
+    "qwen3.5-397b",
+    "qwen4-35b-a3b",
+    "nemotron-SEA-LION-v4.8-120b-a12b",
+    "qwen-SEA-LION-v5-397b-a17b-plus",
+    "deepseek-v4.1-flash-1017"
+  ],
+  "default_model": "gemma-4-26b-a4b-it",
+  "checked_at": "2026-12-19 11:47:29"
+}

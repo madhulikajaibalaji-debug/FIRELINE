@@ -1,0 +1,54 @@
+{
+  "target": "P(>=1 nominal/high-confidence VIIRS S-NPP vegetation-fire detection in a 0.01 deg cell-month) - ignition/activity PROXY",
+  "region_bbox": [
+    76.0,
+    11.0,
+    77.0,
+    12.0
+  ],
+  "split": {
+    "train": "2014-2021",
+    "validation": "2022-2023",
+    "test": "2024-01..latest"
+  },
+  "features": [
+    "elev_mean",
+    "elev_std",
+    "slope_mean",
+    "frac_tree",
+    "frac_shrub",
+    "frac_grass",
+    "frac_crop",
+    "frac_built",
+    "frac_bare",
+    "frac_water",
+    "month_sin",
+    "month_cos",
+    "log_nb_prev_month",
+    "log_nb_prev_12m",
+    "log_nb_clim_same_month"
+  ],
+  "chosen_for_dashboard": "lightgbm",
+  "caveats": [
+    "hotspot labels are a proxy for fire activity, not ignition points",
+    "applied to the 64x64 AOI with 1 km moving-window features; within-km detail comes from terrain/land cover only",
+    "no weather features (ERA5-Land adapter not bundled); season enters via month only"
+  ],
+  "test_metrics_chosen": {
+    "pr_auc_average_precision": 0.0570334912913028,
+    "roc_auc": 0.8962967117941305,
+    "threshold": 0.10575113273287093,
+    "precision": 0.13744075829383887,
+    "recall": 0.07967032967032966,
+    "f1": 0.10086956521739131,
+    "iou": 0.05311355311355311,
+    "dice": 0.10086956521739131,
+    "predicted_to_observed_area_ratio": 0.5796703296703297,
+    "n_pixels": 330000,
+    "n_fire_pixels": 1092,
+    "brier": 0.0032087524562580245,
+    "base_rate": 0.003309090909090909,
+    "positives": 1092,
+    "rows": 330000
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "selection_rule": "highest EVAL average precision; adopt only if >= 0.005 above the reproduced current model",
+  "candidates": {
+    "A_current": {
+      "features": "v1",
+      "params": {
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_data_in_leaf": 500
+      },
+      "ipw_weights": true,
+      "best_iteration": 40,
+      "eval": {
+        "pr_auc_average_precision": 0.18437275377906281,
+        "roc_auc": 0.872331796772746,
+        "threshold": 0.11266461983856782,
+        "precision": 0.22814002703797295,
+        "recall": 0.38983761233600406,
+        "f1": 0.28783424432265936,
+        "iou": 0.16811120264976379,
+        "dice": 0.28783424432265936,
+        "predicted_to_observed_area_ratio": 1.7087646451059517,
+        "n_pixels": 7500385,
+        "n_fire_pixels": 102594
+      },
+      "test": {
+        "pr_auc_average_precision": 0.24873872042471284,
+        "roc_auc": 0.8960661238560108,
+        "threshold": 0.11266461983856782,
+        "precision": 0.23883159626988482,
+        "recall": 0.5162870118936097,
+        "f1": 0.3265861809016956,
+        "iou": 0.1951616373514066,
+        "dice": 0.3265861809016956,
+        "predicted_to_observed_area_ratio": 2.1617198894831082,
+        "n_pixels": 6727699,
+        "n_fire_pixels": 84331,
+        "ap_ci95_pixel_bootstrap": [
+          0.23747969399922159,
+          0.2604507134284475
+        ]
+      }
+    },
+    "B_v2_features": {
+      "features": "v2",
+      "params": {
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_data_in_leaf": 500
+      },
+      "ipw_weights": true,
+      "best_iteration": 94,
+      "eval": {
+        "pr_auc_average_precision": 0.19010951162865997,
+        "roc_auc": 0.8851721853895227,
+        "threshold": 0.1295527708175865,
+        "precision": 0.23450175474627155,
+        "recall": 0.3784041951771059,
+        "f1": 0.2895597531186485,
+        "iou": 0.16928960461881276,
+        "dice": 0.2895597531186485,
+        "predicted_to_observed_area_ratio": 1.6136518704797551,
+        "n_pixels": 7500385,
+        "n_fire_pixels": 102594
+      }
+    },
+    "C_v2_slow": {
+      "features": "v2",
+      "params": {
+        "learning_rate": 0.03,
+        "num_leaves": 63,
+        "min_data_in_leaf": 200
+      },
+      "ipw_weights": true,
+      "best_iteration": 65,
+      "eval": {
+        "pr_auc_average_precision": 0.19286593720904543,
+        "roc_auc": 0.8788507798320295,
+        "threshold": 0.1174376454045962,
+        "precision": 0.2403357295906077,
+        "recall": 0.3695342807571593,
+        "f1": 0.2912499039717293,
+        "iou": 0.17044616684949737,
+        "dice": 0.2912499039717293,
+        "predicted_to_observed_area_ratio": 1.5375752968009826,
+        "n_pixels": 7500385,
+        "n_fire_pixels": 102594
+      },
+      "test": {
+        "pr_auc_average_precision": 0.2498411506961207,
+        "roc_auc": 0.8949577488348115,
+        "threshold": 0.1174376454045962,
+        "precision": 0.25609161199053637,
+        "recall": 0.49801377903736466,
+        "f1": 0.33824755262214745,
+        "iou": 0.20354870134590872,
+        "dice": 0.33824755262214745,
+        "predicted_to_observed_area_ratio": 1.9446704059005586,
+        "n_pixels": 6727699,
+        "n_fire_pixels": 84331,
+        "ap_ci95_pixel_bootstrap": [
+          0.24024652496791837,
+          0.26277095462430455
+        ]
+      }
+    },
+    "D_v2_slow_noweights": {
+      "features": "v2",
+      "params": {
+        "learning_rate": 0.03,
+        "num_leaves": 63,
+        "min_data_in_leaf": 200
+      },
+      "ipw_weights": false,
+      "best_iteration": 18,
+      "eval": {
+        "pr_auc_average_precision": 0.08918251468855697,
+        "roc_auc": 0.7283816040948864,
+        "threshold": 0.17350921323148022,
+        "precision": 0.17224338221291183,
+        "recall": 0.1763163537828723,
+        "f1": 0.17425607136320287,
+        "iou": 0.09544387283999473,
+        "dice": 0.17425607136320287,
+        "predicted_to_observed_area_ratio": 1.0236466070140553,
+        "n_pixels": 7500385,
+        "n_fire_pixels": 102594
+      }
+    }
+  },
+  "selected": "C_v2_slow",
+  "eval_gain_vs_current": 0.00849318342998262,
+  "adopted": true,
+  "runtime_s": 1280.5220258235931,
+  "adopted_as_primary": false,
+  "decision": "v2 (new features + slower learning) won on the eval split (AP 0.193 vs 0.184) and did not drop on test, but the test gain is +0.001 (0.2498 vs 0.2487; pixel-bootstrap 95% CIs [0.240, 0.263] vs [0.237, 0.260]) - not a reliable improvement. F1 rose 0.327 -> 0.338 and over-prediction fell (area ratio 2.16 -> 1.94). The current model stays primary; v2 is kept as models/spread_lgbm_v2.txt with its card for transparency. Finding: dropping the inverse-probability weights halves eval AP (0.089)."
+}

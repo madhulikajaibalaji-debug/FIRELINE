@@ -1,0 +1,104 @@
+{
+  "dataset": "Next Day Wildfire Spread (NDWS), official splits",
+  "pixels": {
+    "train_sampled": 8600258,
+    "eval": 7500385,
+    "test": 6727699
+  },
+  "label_note": "FireMask -1 (uncertain/cloud) pixels excluded; PrevFireMask -1 treated as no fire",
+  "published_reference_test_auc_pr": {
+    "conv_autoencoder": 0.284,
+    "random_forest": 0.225,
+    "logistic_regression": 0.198,
+    "persistence": 0.115,
+    "source": "Huot et al. 2022, Table II (their split handling may differ)"
+  },
+  "results": {
+    "persistence": {
+      "eval": {
+        "pr_auc_average_precision": 0.05974415648179293,
+        "roc_auc": 0.5896364943498111,
+        "threshold": 0.5,
+        "precision": 0.2605216965342695,
+        "recall": 0.18661910053219485,
+        "f1": 0.2174631569980407,
+        "iou": 0.12199644447842792,
+        "dice": 0.2174631569980407,
+        "predicted_to_observed_area_ratio": 0.7163284402596644,
+        "n_pixels": 7500385,
+        "n_fire_pixels": 102594
+      },
+      "test": {
+        "pr_auc_average_precision": 0.1065479686008568,
+        "roc_auc": 0.6332696080701654,
+        "threshold": 0.5,
+        "precision": 0.3571949874998059,
+        "recall": 0.27277039285671933,
+        "f1": 0.3093256236132589,
+        "iou": 0.18295990519140679,
+        "dice": 0.3093256236132589,
+        "predicted_to_observed_area_ratio": 0.7636456344641946,
+        "n_pixels": 6727699,
+        "n_fire_pixels": 84331
+      }
+    },
+    "logistic_regression": {
+      "eval": {
+        "pr_auc_average_precision": 0.15476669451363295,
+        "roc_auc": 0.873719188781938,
+        "threshold": 0.1575414389371872,
+        "precision": 0.24314080443514172,
+        "recall": 0.3351463048521356,
+        "f1": 0.28182451538871356,
+        "iou": 0.16402545485769895,
+        "dice": 0.28182451538871356,
+        "predicted_to_observed_area_ratio": 1.3784041951771058,
+        "n_pixels": 7500385,
+        "n_fire_pixels": 102594
+      },
+      "test": {
+        "pr_auc_average_precision": 0.22360641162301648,
+        "roc_auc": 0.9039378252197923,
+        "threshold": 0.1575414389371872,
+        "precision": 0.27525143986933726,
+        "recall": 0.45563315981074576,
+        "f1": 0.3431832695476651,
+        "iou": 0.2071341164293839,
+        "dice": 0.3431832695476651,
+        "predicted_to_observed_area_ratio": 1.6553343373136806,
+        "n_pixels": 6727699,
+        "n_fire_pixels": 84331
+      }
+    },
+    "lightgbm": {
+      "eval": {
+        "pr_auc_average_precision": 0.18437275377906281,
+        "roc_auc": 0.872331796772746,
+        "threshold": 0.11266461983856782,
+        "precision": 0.22814002703797295,
+        "recall": 0.38983761233600406,
+        "f1": 0.28783424432265936,
+        "iou": 0.16811120264976379,
+        "dice": 0.28783424432265936,
+        "predicted_to_observed_area_ratio": 1.7087646451059517,
+        "n_pixels": 7500385,
+        "n_fire_pixels": 102594
+      },
+      "test": {
+        "pr_auc_average_precision": 0.24873872042471284,
+        "roc_auc": 0.8960661238560108,
+        "threshold": 0.11266461983856782,
+        "precision": 0.23883159626988482,
+        "recall": 0.5162870118936097,
+        "f1": 0.3265861809016956,
+        "iou": 0.1951616373514066,
+        "dice": 0.3265861809016956,
+        "predicted_to_observed_area_ratio": 2.1617198894831082,
+        "n_pixels": 6727699,
+        "n_fire_pixels": 84331
+      },
+      "best_iteration": 40
+    }
+  },
+  "runtime_s": 116.07255005836487
+}

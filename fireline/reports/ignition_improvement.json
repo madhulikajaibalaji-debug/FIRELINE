@@ -1,0 +1,321 @@
+{
+  "diagnostics": {
+    "label": "cell-MONTH (0.01 deg, ~1.1 km): 1 if >= 1 filtered VIIRS detection that month. Not cell-day.",
+    "detections_after_filter": 8766,
+    "positive_cell_months_total": 5003,
+    "mean_detections_per_positive_cell_month": 1.7521487474441528,
+    "share_positive_cell_months_with_1_detection": 0.6687987207675394,
+    "what_it_represents": "satellite-observed fire ACTIVITY (hotspot pixel centres at ~01:30/13:30 overpasses), not ignition points: one fire produces several detections, cloud/canopy/small fires are missed, and agricultural/managed burning is included (type 0 = presumed vegetation fire)",
+    "by_split": {
+      "train": {
+        "cell_months": 960000,
+        "positives": 3037,
+        "negatives": 956963,
+        "prevalence": 0.0031635416666666665
+      },
+      "val": {
+        "cell_months": 240000,
+        "positives": 641,
+        "negatives": 239359,
+        "prevalence": 0.0026708333333333332
+      },
+      "test": {
+        "cell_months": 330000,
+        "positives": 1092,
+        "negatives": 328908,
+        "prevalence": 0.003309090909090909
+      }
+    },
+    "leakage_checks": {
+      "history_features_use_only_previous_months": true,
+      "climatology_uses_only_previous_years": true,
+      "split_by_time_no_overlap": true,
+      "duplicate_detections_removed": 1138,
+      "note": "neighbouring cells in the same month share a fire (spatial autocorrelation): pixel rows are not independent, so CIs below are bootstrapped by MONTH, not by row"
+    }
+  },
+  "selection_rule": "highest VALIDATION average precision; adopt only if >= 0.005 above the current model",
+  "candidates": {
+    "A_current": {
+      "features": "v1",
+      "n_features": 15,
+      "val": {
+        "pr_auc_average_precision": 0.08644105331737507,
+        "roc_auc": 0.9134475477239754,
+        "threshold": 0.10575113273287093,
+        "precision": 0.2144469525959368,
+        "recall": 0.1482059282371295,
+        "f1": 0.1752767527675277,
+        "iou": 0.09605662285136501,
+        "dice": 0.1752767527675277,
+        "predicted_to_observed_area_ratio": 0.6911076443057722,
+        "n_pixels": 240000,
+        "n_fire_pixels": 641,
+        "brier": 0.0025378870274757573
+      },
+      "best_iteration": 391,
+      "test": {
+        "pr_auc_average_precision": 0.0570334912913028,
+        "roc_auc": 0.8962967117941305,
+        "threshold": 0.10575113273287093,
+        "precision": 0.13744075829383887,
+        "recall": 0.07967032967032966,
+        "f1": 0.10086956521739131,
+        "iou": 0.05311355311355311,
+        "dice": 0.10086956521739131,
+        "predicted_to_observed_area_ratio": 0.5796703296703297,
+        "n_pixels": 330000,
+        "n_fire_pixels": 1092,
+        "brier": 0.0032087524562580245,
+        "ap_ci95_month_bootstrap": [
+          0.02545881552463247,
+          0.08903731172846059
+        ],
+        "confusion_matrix": {
+          "tp": 87,
+          "fp": 546,
+          "fn": 1005,
+          "tn": 328362
+        },
+        "accuracy": 0.9953,
+        "accuracy_all_negative": 0.9966909090909091,
+        "ece": 0.000449685190143137,
+        "subsets": {
+          "year 2024": {
+            "ap": 0.07880257903835139,
+            "positives": 473,
+            "prevalence": 0.003941666666666666
+          },
+          "year 2025": {
+            "ap": 0.021100335373264594,
+            "positives": 288,
+            "prevalence": 0.0024
+          },
+          "year 2026": {
+            "ap": 0.0800080339520321,
+            "positives": 331,
+            "prevalence": 0.0036777777777777776
+          },
+          "highlands (mean elevation >= 1200 m)": {
+            "ap": 0.08473654643850013,
+            "positives": 375,
+            "prevalence": 0.007652280379553107
+          },
+          "plains/foothills (< 1200 m)": {
+            "ap": 0.04552426226179706,
+            "positives": 717,
+            "prevalence": 0.002551646826455987
+          },
+          "north half": {
+            "ap": 0.027125202248674058,
+            "positives": 427,
+            "prevalence": 0.002587878787878788
+          },
+          "south half": {
+            "ap": 0.07865279310815101,
+            "positives": 665,
+            "prevalence": 0.00403030303030303
+          },
+          "fire season Jan-Apr": {
+            "ap": 0.06106545783790692,
+            "positives": 1007,
+            "prevalence": 0.008391666666666667
+          },
+          "rest of year": {
+            "ap": 0.006549348565208133,
+            "positives": 85,
+            "prevalence": 0.0004047619047619048
+          }
+        }
+      }
+    },
+    "B_more_history": {
+      "features": "v2",
+      "n_features": 23,
+      "val": {
+        "pr_auc_average_precision": 0.09867637834197417,
+        "roc_auc": 0.9024720496504969,
+        "threshold": 0.03167904235323748,
+        "precision": 0.2,
+        "recall": 0.1606864274570983,
+        "f1": 0.1782006920415225,
+        "iou": 0.09781576448243115,
+        "dice": 0.1782006920415225,
+        "predicted_to_observed_area_ratio": 0.8034321372854915,
+        "n_pixels": 240000,
+        "n_fire_pixels": 641,
+        "brier": 0.002573562948426486
+      },
+      "best_iteration": 17
+    },
+    "C_more_history_regularised": {
+      "features": "v2",
+      "n_features": 23,
+      "val": {
+        "pr_auc_average_precision": 0.12346494960781512,
+        "roc_auc": 0.9023867790050988,
+        "threshold": 0.021363449315404865,
+        "precision": 0.195822454308094,
+        "recall": 0.23400936037441497,
+        "f1": 0.21321961620469085,
+        "iou": 0.11933174224343675,
+        "dice": 0.21321961620469085,
+        "predicted_to_observed_area_ratio": 1.1950078003120126,
+        "n_pixels": 240000,
+        "n_fire_pixels": 641,
+        "brier": 0.0025997837615872044
+      },
+      "best_iteration": 16,
+      "test": {
+        "pr_auc_average_precision": 0.04336280854092795,
+        "roc_auc": 0.8799014647025338,
+        "threshold": 0.021363449315404865,
+        "precision": 0.08385093167701864,
+        "recall": 0.12362637362637363,
+        "f1": 0.09992598075499631,
+        "iou": 0.05259057265290222,
+        "dice": 0.09992598075499631,
+        "predicted_to_observed_area_ratio": 1.4743589743589745,
+        "n_pixels": 330000,
+        "n_fire_pixels": 1092,
+        "brier": 0.003252364052988179,
+        "ap_ci95_month_bootstrap": [
+          0.018514289661361056,
+          0.0828294353176566
+        ],
+        "confusion_matrix": {
+          "tp": 135,
+          "fp": 1475,
+          "fn": 957,
+          "tn": 327433
+        },
+        "accuracy": 0.9926303030303031,
+        "accuracy_all_negative": 0.9966909090909091,
+        "ece": 0.0024014441129903063,
+        "subsets": {
+          "year 2024": {
+            "ap": 0.0866457527199912,
+            "positives": 473,
+            "prevalence": 0.003941666666666666
+          },
+          "year 2025": {
+            "ap": 0.016875413336610648,
+            "positives": 288,
+            "prevalence": 0.0024
+          },
+          "year 2026": {
+            "ap": 0.06796497860615144,
+            "positives": 331,
+            "prevalence": 0.0036777777777777776
+          },
+          "highlands (mean elevation >= 1200 m)": {
+            "ap": 0.07701793508831019,
+            "positives": 375,
+            "prevalence": 0.007652280379553107
+          },
+          "plains/foothills (< 1200 m)": {
+            "ap": 0.02872125610030693,
+            "positives": 717,
+            "prevalence": 0.002551646826455987
+          },
+          "north half": {
+            "ap": 0.020713281112634995,
+            "positives": 427,
+            "prevalence": 0.002587878787878788
+          },
+          "south half": {
+            "ap": 0.05855471936600343,
+            "positives": 665,
+            "prevalence": 0.00403030303030303
+          },
+          "fire season Jan-Apr": {
+            "ap": 0.04651126985385165,
+            "positives": 1007,
+            "prevalence": 0.008391666666666667
+          },
+          "rest of year": {
+            "ap": 0.004269060502574743,
+            "positives": 85,
+            "prevalence": 0.0004047619047619048
+          }
+        }
+      },
+      "gain_importance": {
+        "month_sin": 31968.0,
+        "frac_past_years_active_same_month": 22351.5,
+        "log_nb11_prev_month": 8797.9,
+        "log_region_prev_month": 7193.0,
+        "months_since_activity_nb": 6810.7,
+        "month_cos": 4567.7,
+        "slope_mean": 2851.1,
+        "log_nb_clim_same_month": 2798.1,
+        "elev_mean": 2086.2,
+        "elev_std": 1041.2,
+        "log_nb5_prev_month": 791.1,
+        "frac_crop": 567.2,
+        "frac_grass": 531.8,
+        "frac_tree": 322.7,
+        "log_nb_prev_12m": 173.1,
+        "frac_shrub": 0.0,
+        "frac_built": 0.0,
+        "frac_bare": 0.0,
+        "frac_water": 0.0,
+        "log_nb_prev_month": 0.0,
+        "log_own_prev_month": 0.0,
+        "log_nb_prev_2month": 0.0,
+        "log_nb_same_month_last_year": 0.0
+      }
+    },
+    "D_more_history_balanced": {
+      "features": "v2",
+      "n_features": 23,
+      "val": {
+        "pr_auc_average_precision": 0.05122498269374007,
+        "roc_auc": 0.897731274204866,
+        "threshold": 0.08574071616159351,
+        "precision": 0.10479041916167664,
+        "recall": 0.27301092043681746,
+        "f1": 0.15144958892254434,
+        "iou": 0.08192883895131087,
+        "dice": 0.15144958892254434,
+        "predicted_to_observed_area_ratio": 2.6053042121684866,
+        "n_pixels": 240000,
+        "n_fire_pixels": 641,
+        "brier": 0.002584823366282017
+      },
+      "best_iteration": 2
+    }
+  },
+  "selected": "C_more_history_regularised",
+  "val_gain_vs_current": 0.03702389629044005,
+  "adopted": false,
+  "runtime_s": 484.6583206653595,
+  "model_file": "models/ignition_lgbm_v2.txt",
+  "features_v2": [
+    "elev_mean",
+    "elev_std",
+    "slope_mean",
+    "frac_tree",
+    "frac_shrub",
+    "frac_grass",
+    "frac_crop",
+    "frac_built",
+    "frac_bare",
+    "frac_water",
+    "month_sin",
+    "month_cos",
+    "log_nb_prev_month",
+    "log_nb_prev_12m",
+    "log_nb_clim_same_month",
+    "log_nb5_prev_month",
+    "log_nb11_prev_month",
+    "log_own_prev_month",
+    "log_nb_prev_2month",
+    "log_nb_same_month_last_year",
+    "months_since_activity_nb",
+    "frac_past_years_active_same_month",
+    "log_region_prev_month"
+  ],
+  "threshold": 0.021363449315404865,
+  "decision": "NOT ADOPTED. The candidate chosen on validation (C_more_history_regularised, validation AP 0.124 vs 0.086) scored LOWER on the untouched test years (AP 0.043 vs 0.057; month-bootstrap 95% CIs overlap: [0.019, 0.083] vs [0.025, 0.089]). The validation gain did not generalise from 2022-23 to 2024-26, so the current model is kept. This decision is conservative (keeps the existing model) and is reported as a negative result; no further candidates were tried after seeing the test score."
+}

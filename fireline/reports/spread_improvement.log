@@ -1,0 +1,23 @@
+v1 features loaded 54 s
+A_current eval AP 0.1844 iters 40 344 s
+v2 features loaded 387 s
+B_v2_features eval AP 0.1901 iters 94 690 s
+C_v2_slow eval AP 0.1929 iters 65 1116 s
+D_v2_slow_noweights eval AP 0.0892 iters 18 1226 s
+{
+ "A_current": {
+  "eval": 0.18437275377906281,
+  "test": 0.24873872042471284
+ },
+ "B_v2_features": {
+  "eval": 0.19010951162865997
+ },
+ "C_v2_slow": {
+  "eval": 0.19286593720904543,
+  "test": 0.2498411506961207
+ },
+ "D_v2_slow_noweights": {
+  "eval": 0.08918251468855697
+ }
+}
+selected C_v2_slow adopted True

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+data/raw/ndws/
+results/runs/
+.env
+*.env
+data/raw/firms/cache/

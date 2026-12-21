@@ -1,0 +1,36 @@
+{
+  "model_sha256": "10e17153f449845fd84be63e34c0023db858d99e652434c1f863e40acdbf2ec0",
+  "dataset": "/home/user/ndws_unz/test.zarr",
+  "frozen_threshold": 0.11266461983856782,
+  "new_data_metrics": {
+    "pr_auc_average_precision": 0.24873872042471284,
+    "roc_auc": 0.8960661238560108,
+    "threshold": 0.11266461983856782,
+    "precision": 0.23883159626988482,
+    "recall": 0.5162870118936097,
+    "f1": 0.3265861809016956,
+    "iou": 0.1951616373514066,
+    "dice": 0.3265861809016956,
+    "predicted_to_observed_area_ratio": 2.1617198894831082,
+    "n_pixels": 6727699,
+    "n_fire_pixels": 84331,
+    "pr_auc_95ci_bootstrap_by_sample": [
+      0.23692363503879962,
+      0.2577170782704247
+    ]
+  },
+  "our_ndws_test_metrics": {
+    "pr_auc_average_precision": 0.24873872042471284,
+    "roc_auc": 0.8960661238560108,
+    "threshold": 0.11266461983856782,
+    "precision": 0.23883159626988482,
+    "recall": 0.5162870118936097,
+    "f1": 0.3265861809016956,
+    "iou": 0.1951616373514066,
+    "dice": 0.3265861809016956,
+    "predicted_to_observed_area_ratio": 2.1617198894831082,
+    "n_pixels": 6727699,
+    "n_fire_pixels": 84331
+  },
+  "note": "independent validation: no training, tuning or threshold change on this data"
+}

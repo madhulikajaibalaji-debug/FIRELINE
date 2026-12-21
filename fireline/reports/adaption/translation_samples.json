@@ -1,0 +1,102 @@
+{
+ "model": "gemma-4-26b-a4b-it",
+ "note": "machine translation via Adaption AI; numbers/identifiers verified; wording NOT reviewed by native speakers",
+ "samples": [
+  {
+   "alert": {
+    "zone_id": "Z5",
+    "level": "EVACUATE",
+    "eta_min": null,
+    "fire_in_zone": true
+   },
+   "lang": "ta",
+   "text": "[EXERCISE] காட்டுத்தீயால் குடியிருப்பு மண்டலம் Z5 வெளியேறவும். தீ அந்தப் பகுதியில் உள்ளது. புகை மண்டலத்திலிருந்து உடனடியாக வெளியேறி, அதிகாரப்பூர்வமான அறிவுறுத்தல்களைப் பின்பற்றவும்.",
+   "source": "adaption:gemma-4-26b-a4b-it",
+   "english": "[EXERCISE] Wildfire EVACUATE for settlement zone Z5. Fire is in the area. Leave now, away from the smoke, and follow official instructions."
+  },
+  {
+   "alert": {
+    "zone_id": "Z5",
+    "level": "EVACUATE",
+    "eta_min": null,
+    "fire_in_zone": true
+   },
+   "lang": "kn",
+   "text": "[EXERCISE] ವನ್ಯಜ್ವಾಲೆ (Wildfire) ವಾಸಸ್ಥಳ ವಲಯ Z5 ಅನ್ನು ಖಾಲಿ ಮಾಡಿ. ಬೆಂಕಿ ಆ ಪ್ರದೇಶದಲ್ಲಿದೆ. ಈಗಲೇ ಹೊರಡಿ, ಹೊಗೆಯಿಂದ ದೂರವಿರಿ ಮತ್ತು ಅಧಿಕೃತ ಸೂಚನೆಗಳನ್ನು ಪಾಲಿಸಿ.",
+   "source": "adaption:gemma-4-26b-a4b-it",
+   "english": "[EXERCISE] Wildfire EVACUATE for settlement zone Z5. Fire is in the area. Leave now, away from the smoke, and follow official instructions."
+  },
+  {
+   "alert": {
+    "zone_id": "Z5",
+    "level": "EVACUATE",
+    "eta_min": null,
+    "fire_in_zone": true
+   },
+   "lang": "ml",
+   "text": "[EXERCISE] കാട്ടുതീ കാരണം സെറ്റിൽമെന്റ് സോൺ Z5 ഒഴിപ്പിക്കുക. തീ ഈ പ്രദേശത്തുണ്ട്. പുകയിൽ നിന്നും മാറി ഇപ്പോൾ തന്നെ പുറപ്പെടുക, ഔദ്യോഗിക നിർദ്ദേശങ്ങൾ പാലിക്കുക.",
+   "source": "adaption:gemma-4-26b-a4b-it",
+   "english": "[EXERCISE] Wildfire EVACUATE for settlement zone Z5. Fire is in the area. Leave now, away from the smoke, and follow official instructions."
+  },
+  {
+   "alert": {
+    "zone_id": "Z5",
+    "level": "EVACUATE",
+    "eta_min": null,
+    "fire_in_zone": true
+   },
+   "lang": "hi",
+   "text": "[EXERCISE] बस्ती क्षेत्र Z5 के लिए जंगली आग से निकास (EVACUATE) की चेतावनी। आग इस क्षेत्र में है। अभी निकल जाएं, धुएं से दूर रहें, और आधिकारिक निर्देशों का पालन करें।",
+   "source": "adaption:gemma-4-26b-a4b-it",
+   "english": "[EXERCISE] Wildfire EVACUATE for settlement zone Z5. Fire is in the area. Leave now, away from the smoke, and follow official instructions."
+  },
+  {
+   "alert": {
+    "zone_id": "Z4",
+    "level": "WARNING",
+    "eta_min": 45,
+    "fire_in_zone": false
+   },
+   "lang": "ta",
+   "text": "[EXERCISE] குடியேற்ற மண்டலம் Z4 க்கான காட்டுத்தீ எச்சரிக்கை. தீ சுமார் 45 min நேரத்தில் வரக்கூடும். வெளியேறத் தயாராகுங்கள்; வாகனங்கள் மற்றும் தொலைபேசிகளைத் தயார் நிலையில் வைத்திருக்கவும்.",
+   "source": "adaption:gemma-4-26b-a4b-it",
+   "english": "[EXERCISE] Wildfire WARNING for settlement zone Z4. Fire may arrive in about 45 min. Prepare to leave; keep vehicles and phones ready."
+  },
+  {
+   "alert": {
+    "zone_id": "Z4",
+    "level": "WARNING",
+    "eta_min": 45,
+    "fire_in_zone": false
+   },
+   "lang": "kn",
+   "text": "[EXERCISE] ವಸಾಹತು ವಲಯ Z4 ಗೆ ಕಾಡ್ಗಿಚ್ಚಿನ ಎಚ್ಚರಿಕೆ. ಬೆಂಕಿ ಸುಮಾರು 45 ನಿಮಿಷಗಳಲ್ಲಿ ಬರಬಹುದು. ಹೊರಡಲು ಸಿದ್ಧರಾಗಿ; ವಾಹನಗಳು ಮತ್ತು ಫೋನ್‌ಗಳನ್ನು ಸಿದ್ಧವಾಗಿಟ್ಟುಕೊಳ್ಳಿ.",
+   "source": "adaption:gemma-4-26b-a4b-it",
+   "english": "[EXERCISE] Wildfire WARNING for settlement zone Z4. Fire may arrive in about 45 min. Prepare to leave; keep vehicles and phones ready."
+  },
+  {
+   "alert": {
+    "zone_id": "Z4",
+    "level": "WARNING",
+    "eta_min": 45,
+    "fire_in_zone": false
+   },
+   "lang": "ml",
+   "text": "[EXERCISE] സെറ്റിൽമെന്റ് സോൺ Z4-ൽ കാട്ടുതീ മുന്നറിയിപ്പ്. ഏകദേശം 45 min-നുള്ളിൽ തീ എത്തിച്ചേരാൻ സാധ്യതയുണ്ട്. സ്ഥലം വിട്ടുപോകാൻ തയ്യാറെടുക്കുക; വാഹനങ്ങളും ഫോണുകളും തയ്യാറാക്കി വെക്കുക.",
+   "source": "adaption:gemma-4-26b-a4b-it",
+   "english": "[EXERCISE] Wildfire WARNING for settlement zone Z4. Fire may arrive in about 45 min. Prepare to leave; keep vehicles and phones ready."
+  },
+  {
+   "alert": {
+    "zone_id": "Z4",
+    "level": "WARNING",
+    "eta_min": 45,
+    "fire_in_zone": false
+   },
+   "lang": "hi",
+   "text": "[EXERCISE] बस्ती क्षेत्र Z4 के लिए जंगल की आग की चेतावनी। आग लगभग 45 min में पहुँच सकती है। जाने के लिए तैयार रहें; वाहनों और फोन को तैयार रखें।",
+   "source": "adaption:gemma-4-26b-a4b-it",
+   "english": "[EXERCISE] Wildfire WARNING for settlement zone Z4. Fire may arrive in about 45 min. Prepare to leave; keep vehicles and phones ready."
+  }
+ ]
+}

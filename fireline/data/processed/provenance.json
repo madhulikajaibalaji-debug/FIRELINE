@@ -1,0 +1,63 @@
+{
+  "grid": {
+    "nx": 64,
+    "ny": 64,
+    "cell_m": 100.0,
+    "epsg": 32643,
+    "x0": 675737.0,
+    "y1": 1263914.0,
+    "center_lon": 76.64,
+    "center_lat": 11.4
+  },
+  "aoi_lonlat_bounds": [
+    76.61051947013495,
+    11.370902674523293,
+    76.6694922103343,
+    11.429086324138758
+  ],
+  "core_source": "public",
+  "layers": [
+    {
+      "layer": "elevation_m",
+      "source": "raster",
+      "files": [
+        "/home/user/fireline/data/raw/dem/Copernicus_DSM_COG_10_N11_00_E076_00_DEM_clip.tif"
+      ],
+      "native_resolution": "0.000277778 x 0.000277778 (EPSG:4326)",
+      "data_type": "observed",
+      "method": "area-average resampling",
+      "licence": "Copernicus DEM GLO-30 licence (produced using Copernicus WorldDEM-30)",
+      "notes": []
+    },
+    {
+      "layer": "landcover_class",
+      "source": "raster",
+      "files": [
+        "/home/user/fireline/data/raw/worldcover/ESA_WorldCover_10m_2021_v200_N09E075_Map_clip.tif"
+      ],
+      "native_resolution": "8.33333e-05 x 8.33333e-05 (EPSG:4326)",
+      "data_type": "observed",
+      "method": "mode resampling",
+      "licence": "ESA WorldCover 2021 v200, CC BY 4.0",
+      "notes": []
+    },
+    {
+      "layer": "slope_deg, aspect_deg, hillshade",
+      "data_type": "derived",
+      "method": "Horn 3x3 on the 100 m DEM",
+      "native_resolution": "100 m"
+    },
+    {
+      "layer": "r0, load, mx, residence, burnable",
+      "data_type": "estimated",
+      "method": "lookup table from WorldCover class (config 'fuels'); NOT measured fuel properties",
+      "native_resolution": "10 m classes, mode-resampled to 100 m"
+    },
+    {
+      "layer": "built_up, exposure",
+      "data_type": "derived",
+      "method": "WorldCover class 50 (built-up) and its 1-cell neighbourhood",
+      "native_resolution": "100 m"
+    }
+  ]
+}

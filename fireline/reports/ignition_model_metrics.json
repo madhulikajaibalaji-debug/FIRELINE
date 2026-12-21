@@ -1,0 +1,176 @@
+{
+  "target": "P(>=1 nominal/high-confidence VIIRS S-NPP vegetation-fire detection in a 0.01 deg cell-month) - ignition/activity PROXY",
+  "region_bbox": [
+    76.0,
+    11.0,
+    77.0,
+    12.0
+  ],
+  "cell_deg": 0.01,
+  "data_quality": {
+    "raw_rows": 9904,
+    "after_dedup_conf_type_bbox": 8766,
+    "files": [
+      "firms_VIIRS_SNPP_SP_76_11_77_12_2013-01-01_2026-09-30.csv"
+    ],
+    "date_min": "2013-01-04",
+    "date_max": "2026-09-30",
+    "filter": "confidence in {nominal, high}; type == 0 (presumed vegetation fire); duplicates removed"
+  },
+  "split": {
+    "train": "2014-2021",
+    "validation": "2022-2023",
+    "test": "2024-01..latest"
+  },
+  "features": [
+    "elev_mean",
+    "elev_std",
+    "slope_mean",
+    "frac_tree",
+    "frac_shrub",
+    "frac_grass",
+    "frac_crop",
+    "frac_built",
+    "frac_bare",
+    "frac_water",
+    "month_sin",
+    "month_cos",
+    "log_nb_prev_month",
+    "log_nb_prev_12m",
+    "log_nb_clim_same_month"
+  ],
+  "results": {
+    "climatology": {
+      "val": {
+        "pr_auc_average_precision": 0.06797568844420464,
+        "roc_auc": 0.8239547767982686,
+        "threshold": 1.3350011110305786,
+        "precision": 0.17276422764227642,
+        "recall": 0.13260530421216848,
+        "f1": 0.1500441306266549,
+        "iou": 0.08110687022900763,
+        "dice": 0.1500441306266549,
+        "predicted_to_observed_area_ratio": 0.7675507020280812,
+        "n_pixels": 240000,
+        "n_fire_pixels": 641,
+        "base_rate": 0.0026708333333333332,
+        "positives": 641,
+        "rows": 240000
+      },
+      "test": {
+        "pr_auc_average_precision": 0.04598343014155953,
+        "roc_auc": 0.8151526798903118,
+        "threshold": 1.3350011110305786,
+        "precision": 0.10703812316715543,
+        "recall": 0.06684981684981685,
+        "f1": 0.0822998872604284,
+        "iou": 0.042915931804820694,
+        "dice": 0.0822998872604284,
+        "predicted_to_observed_area_ratio": 0.6245421245421245,
+        "n_pixels": 330000,
+        "n_fire_pixels": 1092,
+        "base_rate": 0.003309090909090909,
+        "positives": 1092,
+        "rows": 330000
+      }
+    },
+    "logistic_regression": {
+      "val": {
+        "pr_auc_average_precision": 0.06772858230173938,
+        "roc_auc": 0.8976260660142356,
+        "threshold": 0.06655040383338928,
+        "precision": 0.16636528028933092,
+        "recall": 0.1435257410296412,
+        "f1": 0.1541038525963149,
+        "iou": 0.08348457350272233,
+        "dice": 0.1541038525963149,
+        "predicted_to_observed_area_ratio": 0.8627145085803433,
+        "n_pixels": 240000,
+        "n_fire_pixels": 641,
+        "brier": 0.002575501101091504,
+        "base_rate": 0.0026708333333333332,
+        "positives": 641,
+        "rows": 240000
+      },
+      "test": {
+        "pr_auc_average_precision": 0.05242341548573572,
+        "roc_auc": 0.8759919883182314,
+        "threshold": 0.06655040383338928,
+        "precision": 0.12977983777520277,
+        "recall": 0.10256410256410256,
+        "f1": 0.1145780051150895,
+        "iou": 0.060770482908301685,
+        "dice": 0.1145780051150895,
+        "predicted_to_observed_area_ratio": 0.7902930402930403,
+        "n_pixels": 330000,
+        "n_fire_pixels": 1092,
+        "brier": 0.0032149762846529484,
+        "base_rate": 0.003309090909090909,
+        "positives": 1092,
+        "rows": 330000
+      }
+    },
+    "lightgbm": {
+      "val": {
+        "pr_auc_average_precision": 0.08644105331737507,
+        "roc_auc": 0.9134475477239754,
+        "threshold": 0.10575113273287093,
+        "precision": 0.2144469525959368,
+        "recall": 0.1482059282371295,
+        "f1": 0.1752767527675277,
+        "iou": 0.09605662285136501,
+        "dice": 0.1752767527675277,
+        "predicted_to_observed_area_ratio": 0.6911076443057722,
+        "n_pixels": 240000,
+        "n_fire_pixels": 641,
+        "brier": 0.0025378870274757573,
+        "base_rate": 0.0026708333333333332,
+        "positives": 641,
+        "rows": 240000
+      },
+      "test": {
+        "pr_auc_average_precision": 0.0570334912913028,
+        "roc_auc": 0.8962967117941305,
+        "threshold": 0.10575113273287093,
+        "precision": 0.13744075829383887,
+        "recall": 0.07967032967032966,
+        "f1": 0.10086956521739131,
+        "iou": 0.05311355311355311,
+        "dice": 0.10086956521739131,
+        "predicted_to_observed_area_ratio": 0.5796703296703297,
+        "n_pixels": 330000,
+        "n_fire_pixels": 1092,
+        "brier": 0.0032087524562580245,
+        "base_rate": 0.003309090909090909,
+        "positives": 1092,
+        "rows": 330000
+      }
+    }
+  },
+  "chosen_for_dashboard": "lightgbm",
+  "chosen_rule": "higher average precision on the VALIDATION years",
+  "lightgbm_best_iteration": 391,
+  "lightgbm_gain_importance": {
+    "month_sin": 67341.5,
+    "log_nb_clim_same_month": 30027.5,
+    "elev_mean": 23212.8,
+    "slope_mean": 18438.5,
+    "log_nb_prev_12m": 13911.1,
+    "elev_std": 13852.0,
+    "frac_grass": 11624.9,
+    "month_cos": 11601.5,
+    "frac_tree": 10713.7,
+    "log_nb_prev_month": 6781.2,
+    "frac_crop": 6292.9,
+    "frac_built": 3601.2,
+    "frac_water": 947.6,
+    "frac_shrub": 753.4,
+    "frac_bare": 528.6
+  },
+  "seed": 42,
+  "caveats": [
+    "hotspot labels are a proxy for fire activity, not ignition points",
+    "applied to the 64x64 AOI with 1 km moving-window features; within-km detail comes from terrain/land cover only",
+    "no weather features (ERA5-Land adapter not bundled); season enters via month only"
+  ]
+}

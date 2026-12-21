@@ -1,0 +1,1170 @@
+id,split,seed,data_type,prompt,completion,facts_json
+brief-2000,holdout,2000,simulated (Fireline physics + forecast),"Wildfire incident status at T+210 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 210
+- status: spreading
+- affected_ha: 40
+- burned_ha: 4
+- burning_ha: 36
+- protected_ha: 11
+- no_suppression_now_ha: 51
+- forecast_60_mean_ha: 139
+- forecast_60_p10_ha: 109
+- forecast_60_p90_ha: 176
+- forecast_120_mean_ha: 241
+- forecast_120_p10_ha: 180
+- forecast_120_p90_ha: 320
+- forecast_confidence: medium
+- wind_ms: 8
+- wind_from_deg: 279
+- wind_from: W
+- rh_pct: 27
+- temp_c: 28
+- max_intensity_kw_m: 2612
+- units_deployed: 1
+- units_total: 2
+- units_reserve: 0
+- water_kl: 2.0
+- head_toward: E
+- priority: Peak intensity 2612 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 21, col 51 (11.4094 N, 76.6579 E)
+- priority: Priority zone 2: row 22, col 41 (11.4085 N, 76.6488 E)
+- alert: zone Z2 EVACUATE ETA 30 min
+- alert: zone Z3 WARNING ETA 160 min
+- alert: zone Z4 WATCH","SITREP T+210 min. Status: spreading. Affected 40 ha (4 ha burned, 36 ha burning); without suppression it would be 51 ha, so 11 ha are protected so far. Weather: wind 8 m/s from W (279 deg), RH 27%, 28 C. Fire head moving E; peak intensity 2612 kW/m. Forecast without further suppression: 139 ha in 60 min (range 109-176), 241 ha in 120 min (range 180-320), confidence medium. Resources: 1 of 2 units tasked, 0 in reserve, 2.0 kL water used. Priorities: Peak intensity 2612 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 21, col 51 (11.4094 N, 76.6579 E); Priority zone 2: row 22, col 41 (11.4085 N, 76.6488 E). Alerts (simulated): Z2 EVACUATE; Z3 WARNING; Z4 WATCH.","{""t_min"": 210, ""status"": ""spreading"", ""affected_ha"": 40, ""burned_ha"": 4, ""burning_ha"": 36, ""protected_ha"": 11, ""no_suppression_now_ha"": 51, ""forecast_60_mean_ha"": 139, ""forecast_60_p10_ha"": 109, ""forecast_60_p90_ha"": 176, ""forecast_120_mean_ha"": 241, ""forecast_120_p10_ha"": 180, ""forecast_120_p90_ha"": 320, ""forecast_confidence"": ""medium"", ""wind_ms"": 8, ""wind_from_deg"": 279, ""wind_from"": ""W"", ""rh_pct"": 27, ""temp_c"": 28, ""max_intensity_kw_m"": 2612, ""units_deployed"": 1, ""units_total"": 2, ""units_reserve"": 0, ""water_kl"": 2.0, ""head_toward"": ""E"", ""priorities"": [""Peak intensity 2612 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 21, col 51 (11.4094 N, 76.6579 E)"", ""Priority zone 2: row 22, col 41 (11.4085 N, 76.6488 E)""], ""alerts"": [{""zone"": ""Z2"", ""level"": ""EVACUATE"", ""eta_min"": 30, ""fire_in_zone"": false}, {""zone"": ""Z3"", ""level"": ""WARNING"", ""eta_min"": 160, ""fire_in_zone"": false}, {""zone"": ""Z4"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2001,holdout,2001,simulated (Fireline physics + forecast),"Wildfire incident status at T+100 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 100
+- status: spreading
+- affected_ha: 7
+- burned_ha: 1
+- burning_ha: 6
+- protected_ha: 1
+- no_suppression_now_ha: 8
+- forecast_60_mean_ha: 14
+- forecast_60_p10_ha: 12
+- forecast_60_p90_ha: 17
+- forecast_120_mean_ha: 23
+- forecast_120_p10_ha: 17
+- forecast_120_p90_ha: 28
+- forecast_confidence: medium
+- wind_ms: 5
+- wind_from_deg: 171
+- wind_from: S
+- rh_pct: 22
+- temp_c: 32
+- max_intensity_kw_m: 1663
+- units_deployed: 0
+- units_total: 2
+- units_reserve: 0
+- water_kl: 0.5
+- head_toward: N
+- priority: Peak intensity 1663 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 4, col 9 (11.4250 N, 76.6195 E)","SITREP T+100 min. Status: spreading. Affected 7 ha (1 ha burned, 6 ha burning); without suppression it would be 8 ha, so 1 ha are protected so far. Weather: wind 5 m/s from S (171 deg), RH 22%, 32 C. Fire head moving N; peak intensity 1663 kW/m. Forecast without further suppression: 14 ha in 60 min (range 12-17), 23 ha in 120 min (range 17-28), confidence medium. Resources: 0 of 2 units tasked, 0 in reserve, 0.5 kL water used. Priorities: Peak intensity 1663 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 4, col 9 (11.4250 N, 76.6195 E).","{""t_min"": 100, ""status"": ""spreading"", ""affected_ha"": 7, ""burned_ha"": 1, ""burning_ha"": 6, ""protected_ha"": 1, ""no_suppression_now_ha"": 8, ""forecast_60_mean_ha"": 14, ""forecast_60_p10_ha"": 12, ""forecast_60_p90_ha"": 17, ""forecast_120_mean_ha"": 23, ""forecast_120_p10_ha"": 17, ""forecast_120_p90_ha"": 28, ""forecast_confidence"": ""medium"", ""wind_ms"": 5, ""wind_from_deg"": 171, ""wind_from"": ""S"", ""rh_pct"": 22, ""temp_c"": 32, ""max_intensity_kw_m"": 1663, ""units_deployed"": 0, ""units_total"": 2, ""units_reserve"": 0, ""water_kl"": 0.5, ""head_toward"": ""N"", ""priorities"": [""Peak intensity 1663 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 4, col 9 (11.4250 N, 76.6195 E)""], ""alerts"": []}"
+brief-2002,holdout,2002,simulated (Fireline physics + forecast),"Wildfire incident status at T+290 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 290
+- status: spreading
+- affected_ha: 201
+- burned_ha: 20
+- burning_ha: 181
+- protected_ha: 4
+- no_suppression_now_ha: 205
+- forecast_60_mean_ha: 336
+- forecast_60_p10_ha: 280
+- forecast_60_p90_ha: 388
+- forecast_120_mean_ha: 466
+- forecast_120_p10_ha: 359
+- forecast_120_p90_ha: 551
+- forecast_confidence: medium
+- wind_ms: 10
+- wind_from_deg: 164
+- wind_from: S
+- rh_pct: 28
+- temp_c: 25
+- max_intensity_kw_m: 3333
+- units_deployed: 5
+- units_total: 6
+- units_reserve: 0
+- water_kl: 4.5
+- head_toward: N
+- priority: Peak intensity 3333 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 33, col 11 (11.3987 N, 76.6212 E)
+- priority: Priority zone 2: row 43, col 6 (11.3897 N, 76.6166 E)","SITREP T+290 min. Status: spreading. Affected 201 ha (20 ha burned, 181 ha burning); without suppression it would be 205 ha, so 4 ha are protected so far. Weather: wind 10 m/s from S (164 deg), RH 28%, 25 C. Fire head moving N; peak intensity 3333 kW/m. Forecast without further suppression: 336 ha in 60 min (range 280-388), 466 ha in 120 min (range 359-551), confidence medium. Resources: 5 of 6 units tasked, 0 in reserve, 4.5 kL water used. Priorities: Peak intensity 3333 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 33, col 11 (11.3987 N, 76.6212 E); Priority zone 2: row 43, col 6 (11.3897 N, 76.6166 E).","{""t_min"": 290, ""status"": ""spreading"", ""affected_ha"": 201, ""burned_ha"": 20, ""burning_ha"": 181, ""protected_ha"": 4, ""no_suppression_now_ha"": 205, ""forecast_60_mean_ha"": 336, ""forecast_60_p10_ha"": 280, ""forecast_60_p90_ha"": 388, ""forecast_120_mean_ha"": 466, ""forecast_120_p10_ha"": 359, ""forecast_120_p90_ha"": 551, ""forecast_confidence"": ""medium"", ""wind_ms"": 10, ""wind_from_deg"": 164, ""wind_from"": ""S"", ""rh_pct"": 28, ""temp_c"": 25, ""max_intensity_kw_m"": 3333, ""units_deployed"": 5, ""units_total"": 6, ""units_reserve"": 0, ""water_kl"": 4.5, ""head_toward"": ""N"", ""priorities"": [""Peak intensity 3333 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 33, col 11 (11.3987 N, 76.6212 E)"", ""Priority zone 2: row 43, col 6 (11.3897 N, 76.6166 E)""], ""alerts"": []}"
+brief-2003,holdout,2003,simulated (Fireline physics + forecast),"Wildfire incident status at T+270 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 270
+- status: spreading
+- affected_ha: 284
+- burned_ha: 90
+- burning_ha: 194
+- protected_ha: 34
+- no_suppression_now_ha: 336
+- forecast_60_mean_ha: 398
+- forecast_60_p10_ha: 362
+- forecast_60_p90_ha: 456
+- forecast_120_mean_ha: 542
+- forecast_120_p10_ha: 448
+- forecast_120_p90_ha: 696
+- forecast_confidence: medium
+- wind_ms: 9
+- wind_from_deg: 157
+- wind_from: SE
+- rh_pct: 35
+- temp_c: 32
+- max_intensity_kw_m: 3286
+- units_deployed: 1
+- units_total: 5
+- units_reserve: 0
+- water_kl: 6.0
+- head_toward: NW
+- priority: Peak intensity 3286 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 33, col 37 (11.3986 N, 76.6450 E)
+- priority: Priority zone 2: row 50, col 33 (11.3833 N, 76.6413 E)
+- alert: zone Z4 EVACUATE (fire in zone)
+- alert: zone Z5 EVACUATE (fire in zone)
+- alert: zone Z2 WATCH","SITREP T+270 min. Status: spreading. Affected 284 ha (90 ha burned, 194 ha burning); without suppression it would be 336 ha, so 34 ha are protected so far. Weather: wind 9 m/s from SE (157 deg), RH 35%, 32 C. Fire head moving NW; peak intensity 3286 kW/m. Forecast without further suppression: 398 ha in 60 min (range 362-456), 542 ha in 120 min (range 448-696), confidence medium. Resources: 1 of 5 units tasked, 0 in reserve, 6.0 kL water used. Priorities: Peak intensity 3286 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 33, col 37 (11.3986 N, 76.6450 E); Priority zone 2: row 50, col 33 (11.3833 N, 76.6413 E). Alerts (simulated): Z4 EVACUATE; Z5 EVACUATE; Z2 WATCH.","{""t_min"": 270, ""status"": ""spreading"", ""affected_ha"": 284, ""burned_ha"": 90, ""burning_ha"": 194, ""protected_ha"": 34, ""no_suppression_now_ha"": 336, ""forecast_60_mean_ha"": 398, ""forecast_60_p10_ha"": 362, ""forecast_60_p90_ha"": 456, ""forecast_120_mean_ha"": 542, ""forecast_120_p10_ha"": 448, ""forecast_120_p90_ha"": 696, ""forecast_confidence"": ""medium"", ""wind_ms"": 9, ""wind_from_deg"": 157, ""wind_from"": ""SE"", ""rh_pct"": 35, ""temp_c"": 32, ""max_intensity_kw_m"": 3286, ""units_deployed"": 1, ""units_total"": 5, ""units_reserve"": 0, ""water_kl"": 6.0, ""head_toward"": ""NW"", ""priorities"": [""Peak intensity 3286 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 33, col 37 (11.3986 N, 76.6450 E)"", ""Priority zone 2: row 50, col 33 (11.3833 N, 76.6413 E)""], ""alerts"": [{""zone"": ""Z4"", ""level"": ""EVACUATE"", ""eta_min"": 0, ""fire_in_zone"": true}, {""zone"": ""Z5"", ""level"": ""EVACUATE"", ""eta_min"": 0, ""fire_in_zone"": true}, {""zone"": ""Z2"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2004,holdout,2004,simulated (Fireline physics + forecast),"Wildfire incident status at T+120 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 120
+- status: spreading
+- affected_ha: 13
+- burned_ha: 2
+- burning_ha: 11
+- protected_ha: 3
+- no_suppression_now_ha: 16
+- forecast_60_mean_ha: 25
+- forecast_60_p10_ha: 23
+- forecast_60_p90_ha: 27
+- forecast_120_mean_ha: 40
+- forecast_120_p10_ha: 35
+- forecast_120_p90_ha: 46
+- forecast_confidence: high
+- wind_ms: 6
+- wind_from_deg: 330
+- wind_from: NW
+- rh_pct: 25
+- temp_c: 29
+- max_intensity_kw_m: 1949
+- units_deployed: 0
+- units_total: 4
+- units_reserve: 0
+- water_kl: 1.0
+- head_toward: SE
+- priority: Peak intensity 1949 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 46, col 11 (11.3870 N, 76.6211 E)","SITREP T+120 min. Status: spreading. Affected 13 ha (2 ha burned, 11 ha burning); without suppression it would be 16 ha, so 3 ha are protected so far. Weather: wind 6 m/s from NW (330 deg), RH 25%, 29 C. Fire head moving SE; peak intensity 1949 kW/m. Forecast without further suppression: 25 ha in 60 min (range 23-27), 40 ha in 120 min (range 35-46), confidence high. Resources: 0 of 4 units tasked, 0 in reserve, 1.0 kL water used. Priorities: Peak intensity 1949 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 46, col 11 (11.3870 N, 76.6211 E).","{""t_min"": 120, ""status"": ""spreading"", ""affected_ha"": 13, ""burned_ha"": 2, ""burning_ha"": 11, ""protected_ha"": 3, ""no_suppression_now_ha"": 16, ""forecast_60_mean_ha"": 25, ""forecast_60_p10_ha"": 23, ""forecast_60_p90_ha"": 27, ""forecast_120_mean_ha"": 40, ""forecast_120_p10_ha"": 35, ""forecast_120_p90_ha"": 46, ""forecast_confidence"": ""high"", ""wind_ms"": 6, ""wind_from_deg"": 330, ""wind_from"": ""NW"", ""rh_pct"": 25, ""temp_c"": 29, ""max_intensity_kw_m"": 1949, ""units_deployed"": 0, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 1.0, ""head_toward"": ""SE"", ""priorities"": [""Peak intensity 1949 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 46, col 11 (11.3870 N, 76.6211 E)""], ""alerts"": []}"
+brief-2005,holdout,2005,simulated (Fireline physics + forecast),"Wildfire incident status at T+170 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 170
+- status: spreading
+- affected_ha: 18
+- burned_ha: 16
+- burning_ha: 2
+- protected_ha: 24
+- no_suppression_now_ha: 52
+- forecast_60_mean_ha: 20
+- forecast_60_p10_ha: 19
+- forecast_60_p90_ha: 22
+- forecast_120_mean_ha: 33
+- forecast_120_p10_ha: 25
+- forecast_120_p90_ha: 41
+- forecast_confidence: low
+- wind_ms: 7
+- wind_from_deg: 290
+- wind_from: W
+- rh_pct: 12
+- temp_c: 31
+- max_intensity_kw_m: 2552
+- units_deployed: 0
+- units_total: 5
+- units_reserve: 0
+- water_kl: 7.0
+- head_toward: E
+- priority: Peak intensity 2552 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 20, col 43 (11.4103 N, 76.6506 E)
+- alert: zone Z2 WATCH ETA 178 min
+- alert: zone Z3 WATCH","SITREP T+170 min. Status: spreading. Affected 18 ha (16 ha burned, 2 ha burning); without suppression it would be 52 ha, so 24 ha are protected so far. Weather: wind 7 m/s from W (290 deg), RH 12%, 31 C. Fire head moving E; peak intensity 2552 kW/m. Forecast without further suppression: 20 ha in 60 min (range 19-22), 33 ha in 120 min (range 25-41), confidence low. Resources: 0 of 5 units tasked, 0 in reserve, 7.0 kL water used. Priorities: Peak intensity 2552 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 20, col 43 (11.4103 N, 76.6506 E). Alerts (simulated): Z2 WATCH; Z3 WATCH.","{""t_min"": 170, ""status"": ""spreading"", ""affected_ha"": 18, ""burned_ha"": 16, ""burning_ha"": 2, ""protected_ha"": 24, ""no_suppression_now_ha"": 52, ""forecast_60_mean_ha"": 20, ""forecast_60_p10_ha"": 19, ""forecast_60_p90_ha"": 22, ""forecast_120_mean_ha"": 33, ""forecast_120_p10_ha"": 25, ""forecast_120_p90_ha"": 41, ""forecast_confidence"": ""low"", ""wind_ms"": 7, ""wind_from_deg"": 290, ""wind_from"": ""W"", ""rh_pct"": 12, ""temp_c"": 31, ""max_intensity_kw_m"": 2552, ""units_deployed"": 0, ""units_total"": 5, ""units_reserve"": 0, ""water_kl"": 7.0, ""head_toward"": ""E"", ""priorities"": [""Peak intensity 2552 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 20, col 43 (11.4103 N, 76.6506 E)""], ""alerts"": [{""zone"": ""Z2"", ""level"": ""WATCH"", ""eta_min"": 178, ""fire_in_zone"": false}, {""zone"": ""Z3"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2006,holdout,2006,simulated (Fireline physics + forecast),"Wildfire incident status at T+190 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 190
+- status: extinguished
+- affected_ha: 5
+- burned_ha: 5
+- burning_ha: 0
+- protected_ha: 47
+- no_suppression_now_ha: 59
+- forecast_60_mean_ha: 5
+- forecast_60_p10_ha: 5
+- forecast_60_p90_ha: 5
+- forecast_120_mean_ha: 5
+- forecast_120_p10_ha: 5
+- forecast_120_p90_ha: 5
+- forecast_confidence: high
+- wind_ms: 7
+- wind_from_deg: 109
+- wind_from: E
+- rh_pct: 19
+- temp_c: 27
+- max_intensity_kw_m: 0
+- units_deployed: 0
+- units_total: 4
+- units_reserve: 0
+- water_kl: 3.0
+- head_toward: none","SITREP T+190 min. Status: extinguished. Affected 5 ha (5 ha burned, 0 ha burning); without suppression it would be 59 ha, so 47 ha are protected so far. Weather: wind 7 m/s from E (109 deg), RH 19%, 27 C. No active fire front. Forecast without further suppression: 5 ha in 60 min (range 5-5), 5 ha in 120 min (range 5-5), confidence high. Resources: 0 of 4 units tasked, 0 in reserve, 3.0 kL water used.","{""t_min"": 190, ""status"": ""extinguished"", ""affected_ha"": 5, ""burned_ha"": 5, ""burning_ha"": 0, ""protected_ha"": 47, ""no_suppression_now_ha"": 59, ""forecast_60_mean_ha"": 5, ""forecast_60_p10_ha"": 5, ""forecast_60_p90_ha"": 5, ""forecast_120_mean_ha"": 5, ""forecast_120_p10_ha"": 5, ""forecast_120_p90_ha"": 5, ""forecast_confidence"": ""high"", ""wind_ms"": 7, ""wind_from_deg"": 109, ""wind_from"": ""E"", ""rh_pct"": 19, ""temp_c"": 27, ""max_intensity_kw_m"": 0, ""units_deployed"": 0, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 3.0, ""head_toward"": ""none"", ""priorities"": [], ""alerts"": []}"
+brief-2007,holdout,2007,simulated (Fireline physics + forecast),"Wildfire incident status at T+170 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 170
+- status: spreading
+- affected_ha: 20
+- burned_ha: 5
+- burning_ha: 15
+- protected_ha: 3
+- no_suppression_now_ha: 25
+- forecast_60_mean_ha: 51
+- forecast_60_p10_ha: 38
+- forecast_60_p90_ha: 66
+- forecast_120_mean_ha: 90
+- forecast_120_p10_ha: 69
+- forecast_120_p90_ha: 124
+- forecast_confidence: medium
+- wind_ms: 7
+- wind_from_deg: 78
+- wind_from: E
+- rh_pct: 19
+- temp_c: 29
+- max_intensity_kw_m: 2498
+- units_deployed: 0
+- units_total: 4
+- units_reserve: 0
+- water_kl: 4.0
+- head_toward: W
+- priority: Peak intensity 2498 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 27, col 41 (11.4040 N, 76.6487 E)
+- priority: Priority zone 2: row 29, col 46 (11.4022 N, 76.6533 E)
+- alert: zone Z4 WATCH","SITREP T+170 min. Status: spreading. Affected 20 ha (5 ha burned, 15 ha burning); without suppression it would be 25 ha, so 3 ha are protected so far. Weather: wind 7 m/s from E (78 deg), RH 19%, 29 C. Fire head moving W; peak intensity 2498 kW/m. Forecast without further suppression: 51 ha in 60 min (range 38-66), 90 ha in 120 min (range 69-124), confidence medium. Resources: 0 of 4 units tasked, 0 in reserve, 4.0 kL water used. Priorities: Peak intensity 2498 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 27, col 41 (11.4040 N, 76.6487 E); Priority zone 2: row 29, col 46 (11.4022 N, 76.6533 E). Alerts (simulated): Z4 WATCH.","{""t_min"": 170, ""status"": ""spreading"", ""affected_ha"": 20, ""burned_ha"": 5, ""burning_ha"": 15, ""protected_ha"": 3, ""no_suppression_now_ha"": 25, ""forecast_60_mean_ha"": 51, ""forecast_60_p10_ha"": 38, ""forecast_60_p90_ha"": 66, ""forecast_120_mean_ha"": 90, ""forecast_120_p10_ha"": 69, ""forecast_120_p90_ha"": 124, ""forecast_confidence"": ""medium"", ""wind_ms"": 7, ""wind_from_deg"": 78, ""wind_from"": ""E"", ""rh_pct"": 19, ""temp_c"": 29, ""max_intensity_kw_m"": 2498, ""units_deployed"": 0, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 4.0, ""head_toward"": ""W"", ""priorities"": [""Peak intensity 2498 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 27, col 41 (11.4040 N, 76.6487 E)"", ""Priority zone 2: row 29, col 46 (11.4022 N, 76.6533 E)""], ""alerts"": [{""zone"": ""Z4"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2008,holdout,2008,simulated (Fireline physics + forecast),"Wildfire incident status at T+220 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 220
+- status: extinguished
+- affected_ha: 10
+- burned_ha: 10
+- burning_ha: 0
+- protected_ha: 57
+- no_suppression_now_ha: 78
+- forecast_60_mean_ha: 10
+- forecast_60_p10_ha: 10
+- forecast_60_p90_ha: 10
+- forecast_120_mean_ha: 10
+- forecast_120_p10_ha: 10
+- forecast_120_p90_ha: 10
+- forecast_confidence: high
+- wind_ms: 8
+- wind_from_deg: 305
+- wind_from: NW
+- rh_pct: 18
+- temp_c: 24
+- max_intensity_kw_m: 0
+- units_deployed: 0
+- units_total: 6
+- units_reserve: 0
+- water_kl: 5.5
+- head_toward: none","SITREP T+220 min. Status: extinguished. Affected 10 ha (10 ha burned, 0 ha burning); without suppression it would be 78 ha, so 57 ha are protected so far. Weather: wind 8 m/s from NW (305 deg), RH 18%, 24 C. No active fire front. Forecast without further suppression: 10 ha in 60 min (range 10-10), 10 ha in 120 min (range 10-10), confidence high. Resources: 0 of 6 units tasked, 0 in reserve, 5.5 kL water used.","{""t_min"": 220, ""status"": ""extinguished"", ""affected_ha"": 10, ""burned_ha"": 10, ""burning_ha"": 0, ""protected_ha"": 57, ""no_suppression_now_ha"": 78, ""forecast_60_mean_ha"": 10, ""forecast_60_p10_ha"": 10, ""forecast_60_p90_ha"": 10, ""forecast_120_mean_ha"": 10, ""forecast_120_p10_ha"": 10, ""forecast_120_p90_ha"": 10, ""forecast_confidence"": ""high"", ""wind_ms"": 8, ""wind_from_deg"": 305, ""wind_from"": ""NW"", ""rh_pct"": 18, ""temp_c"": 24, ""max_intensity_kw_m"": 0, ""units_deployed"": 0, ""units_total"": 6, ""units_reserve"": 0, ""water_kl"": 5.5, ""head_toward"": ""none"", ""priorities"": [], ""alerts"": []}"
+brief-2009,holdout,2009,simulated (Fireline physics + forecast),"Wildfire incident status at T+200 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 200
+- status: spreading
+- affected_ha: 42
+- burned_ha: 0
+- burning_ha: 42
+- protected_ha: 0
+- no_suppression_now_ha: 42
+- forecast_60_mean_ha: 68
+- forecast_60_p10_ha: 61
+- forecast_60_p90_ha: 74
+- forecast_120_mean_ha: 108
+- forecast_120_p10_ha: 86
+- forecast_120_p90_ha: 128
+- forecast_confidence: medium
+- wind_ms: 8
+- wind_from_deg: 77
+- wind_from: E
+- rh_pct: 20
+- temp_c: 27
+- max_intensity_kw_m: 2762
+- units_deployed: 1
+- units_total: 4
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: W
+- priority: Peak intensity 2762 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 55, col 7 (11.3789 N, 76.6174 E)
+- priority: Priority zone 2: row 58, col 12 (11.3761 N, 76.6220 E)
+- priority: Priority zone 3: row 57, col 14 (11.3770 N, 76.6238 E)","SITREP T+200 min. Status: spreading. Affected 42 ha (0 ha burned, 42 ha burning); without suppression it would be 42 ha, so 0 ha are protected so far. Weather: wind 8 m/s from E (77 deg), RH 20%, 27 C. Fire head moving W; peak intensity 2762 kW/m. Forecast without further suppression: 68 ha in 60 min (range 61-74), 108 ha in 120 min (range 86-128), confidence medium. Resources: 1 of 4 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 2762 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 55, col 7 (11.3789 N, 76.6174 E); Priority zone 2: row 58, col 12 (11.3761 N, 76.6220 E); Priority zone 3: row 57, col 14 (11.3770 N, 76.6238 E).","{""t_min"": 200, ""status"": ""spreading"", ""affected_ha"": 42, ""burned_ha"": 0, ""burning_ha"": 42, ""protected_ha"": 0, ""no_suppression_now_ha"": 42, ""forecast_60_mean_ha"": 68, ""forecast_60_p10_ha"": 61, ""forecast_60_p90_ha"": 74, ""forecast_120_mean_ha"": 108, ""forecast_120_p10_ha"": 86, ""forecast_120_p90_ha"": 128, ""forecast_confidence"": ""medium"", ""wind_ms"": 8, ""wind_from_deg"": 77, ""wind_from"": ""E"", ""rh_pct"": 20, ""temp_c"": 27, ""max_intensity_kw_m"": 2762, ""units_deployed"": 1, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""W"", ""priorities"": [""Peak intensity 2762 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 55, col 7 (11.3789 N, 76.6174 E)"", ""Priority zone 2: row 58, col 12 (11.3761 N, 76.6220 E)"", ""Priority zone 3: row 57, col 14 (11.3770 N, 76.6238 E)""], ""alerts"": []}"
+brief-2010,holdout,2010,simulated (Fireline physics + forecast),"Wildfire incident status at T+200 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 200
+- status: extinguished
+- affected_ha: 5
+- burned_ha: 5
+- burning_ha: 0
+- protected_ha: 29
+- no_suppression_now_ha: 42
+- forecast_60_mean_ha: 5
+- forecast_60_p10_ha: 5
+- forecast_60_p90_ha: 5
+- forecast_120_mean_ha: 5
+- forecast_120_p10_ha: 5
+- forecast_120_p90_ha: 5
+- forecast_confidence: high
+- wind_ms: 8
+- wind_from_deg: 241
+- wind_from: SW
+- rh_pct: 32
+- temp_c: 26
+- max_intensity_kw_m: 0
+- units_deployed: 0
+- units_total: 5
+- units_reserve: 0
+- water_kl: 2.0
+- head_toward: none","SITREP T+200 min. Status: extinguished. Affected 5 ha (5 ha burned, 0 ha burning); without suppression it would be 42 ha, so 29 ha are protected so far. Weather: wind 8 m/s from SW (241 deg), RH 32%, 26 C. No active fire front. Forecast without further suppression: 5 ha in 60 min (range 5-5), 5 ha in 120 min (range 5-5), confidence high. Resources: 0 of 5 units tasked, 0 in reserve, 2.0 kL water used.","{""t_min"": 200, ""status"": ""extinguished"", ""affected_ha"": 5, ""burned_ha"": 5, ""burning_ha"": 0, ""protected_ha"": 29, ""no_suppression_now_ha"": 42, ""forecast_60_mean_ha"": 5, ""forecast_60_p10_ha"": 5, ""forecast_60_p90_ha"": 5, ""forecast_120_mean_ha"": 5, ""forecast_120_p10_ha"": 5, ""forecast_120_p90_ha"": 5, ""forecast_confidence"": ""high"", ""wind_ms"": 8, ""wind_from_deg"": 241, ""wind_from"": ""SW"", ""rh_pct"": 32, ""temp_c"": 26, ""max_intensity_kw_m"": 0, ""units_deployed"": 0, ""units_total"": 5, ""units_reserve"": 0, ""water_kl"": 2.0, ""head_toward"": ""none"", ""priorities"": [], ""alerts"": []}"
+brief-2011,holdout,2011,simulated (Fireline physics + forecast),"Wildfire incident status at T+120 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 120
+- status: spreading
+- affected_ha: 26
+- burned_ha: 18
+- burning_ha: 8
+- protected_ha: 6
+- no_suppression_now_ha: 37
+- forecast_60_mean_ha: 32
+- forecast_60_p10_ha: 29
+- forecast_60_p90_ha: 37
+- forecast_120_mean_ha: 48
+- forecast_120_p10_ha: 34
+- forecast_120_p90_ha: 64
+- forecast_confidence: low
+- wind_ms: 6
+- wind_from_deg: 246
+- wind_from: SW
+- rh_pct: 27
+- temp_c: 26
+- max_intensity_kw_m: 1744
+- units_deployed: 3
+- units_total: 6
+- units_reserve: 0
+- water_kl: 4.0
+- head_toward: NE
+- priority: Peak intensity 1744 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 45, col 57 (11.3877 N, 76.6633 E)
+- priority: Priority zone 2: row 38, col 56 (11.3940 N, 76.6624 E)
+- alert: zone Z3 WATCH
+- alert: zone Z7 WATCH
+- alert: zone Z8 WATCH","SITREP T+120 min. Status: spreading. Affected 26 ha (18 ha burned, 8 ha burning); without suppression it would be 37 ha, so 6 ha are protected so far. Weather: wind 6 m/s from SW (246 deg), RH 27%, 26 C. Fire head moving NE; peak intensity 1744 kW/m. Forecast without further suppression: 32 ha in 60 min (range 29-37), 48 ha in 120 min (range 34-64), confidence low. Resources: 3 of 6 units tasked, 0 in reserve, 4.0 kL water used. Priorities: Peak intensity 1744 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 45, col 57 (11.3877 N, 76.6633 E); Priority zone 2: row 38, col 56 (11.3940 N, 76.6624 E). Alerts (simulated): Z3 WATCH; Z7 WATCH; Z8 WATCH.","{""t_min"": 120, ""status"": ""spreading"", ""affected_ha"": 26, ""burned_ha"": 18, ""burning_ha"": 8, ""protected_ha"": 6, ""no_suppression_now_ha"": 37, ""forecast_60_mean_ha"": 32, ""forecast_60_p10_ha"": 29, ""forecast_60_p90_ha"": 37, ""forecast_120_mean_ha"": 48, ""forecast_120_p10_ha"": 34, ""forecast_120_p90_ha"": 64, ""forecast_confidence"": ""low"", ""wind_ms"": 6, ""wind_from_deg"": 246, ""wind_from"": ""SW"", ""rh_pct"": 27, ""temp_c"": 26, ""max_intensity_kw_m"": 1744, ""units_deployed"": 3, ""units_total"": 6, ""units_reserve"": 0, ""water_kl"": 4.0, ""head_toward"": ""NE"", ""priorities"": [""Peak intensity 1744 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 45, col 57 (11.3877 N, 76.6633 E)"", ""Priority zone 2: row 38, col 56 (11.3940 N, 76.6624 E)""], ""alerts"": [{""zone"": ""Z3"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}, {""zone"": ""Z7"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}, {""zone"": ""Z8"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2012,holdout,2012,simulated (Fireline physics + forecast),"Wildfire incident status at T+70 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 70
+- status: spreading
+- affected_ha: 2
+- burned_ha: 0
+- burning_ha: 2
+- protected_ha: 0
+- no_suppression_now_ha: 2
+- forecast_60_mean_ha: 6
+- forecast_60_p10_ha: 5
+- forecast_60_p90_ha: 6
+- forecast_120_mean_ha: 11
+- forecast_120_p10_ha: 9
+- forecast_120_p90_ha: 15
+- forecast_confidence: medium
+- wind_ms: 4
+- wind_from_deg: 129
+- wind_from: SE
+- rh_pct: 31
+- temp_c: 26
+- max_intensity_kw_m: 1158
+- units_deployed: 0
+- units_total: 4
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: NW
+- priority: Peak intensity 1158 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 50, col 8 (11.3834 N, 76.6184 E)","SITREP T+70 min. Status: spreading. Affected 2 ha (0 ha burned, 2 ha burning); without suppression it would be 2 ha, so 0 ha are protected so far. Weather: wind 4 m/s from SE (129 deg), RH 31%, 26 C. Fire head moving NW; peak intensity 1158 kW/m. Forecast without further suppression: 6 ha in 60 min (range 5-6), 11 ha in 120 min (range 9-15), confidence medium. Resources: 0 of 4 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 1158 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 50, col 8 (11.3834 N, 76.6184 E).","{""t_min"": 70, ""status"": ""spreading"", ""affected_ha"": 2, ""burned_ha"": 0, ""burning_ha"": 2, ""protected_ha"": 0, ""no_suppression_now_ha"": 2, ""forecast_60_mean_ha"": 6, ""forecast_60_p10_ha"": 5, ""forecast_60_p90_ha"": 6, ""forecast_120_mean_ha"": 11, ""forecast_120_p10_ha"": 9, ""forecast_120_p90_ha"": 15, ""forecast_confidence"": ""medium"", ""wind_ms"": 4, ""wind_from_deg"": 129, ""wind_from"": ""SE"", ""rh_pct"": 31, ""temp_c"": 26, ""max_intensity_kw_m"": 1158, ""units_deployed"": 0, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""NW"", ""priorities"": [""Peak intensity 1158 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 50, col 8 (11.3834 N, 76.6184 E)""], ""alerts"": []}"
+brief-2013,holdout,2013,simulated (Fireline physics + forecast),"Wildfire incident status at T+120 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 120
+- status: extinguished
+- affected_ha: 3
+- burned_ha: 3
+- burning_ha: 0
+- protected_ha: 4
+- no_suppression_now_ha: 9
+- forecast_60_mean_ha: 3
+- forecast_60_p10_ha: 3
+- forecast_60_p90_ha: 3
+- forecast_120_mean_ha: 3
+- forecast_120_p10_ha: 3
+- forecast_120_p90_ha: 3
+- forecast_confidence: high
+- wind_ms: 6
+- wind_from_deg: 71
+- wind_from: E
+- rh_pct: 31
+- temp_c: 32
+- max_intensity_kw_m: 0
+- units_deployed: 0
+- units_total: 3
+- units_reserve: 0
+- water_kl: 1.0
+- head_toward: none","SITREP T+120 min. Status: extinguished. Affected 3 ha (3 ha burned, 0 ha burning); without suppression it would be 9 ha, so 4 ha are protected so far. Weather: wind 6 m/s from E (71 deg), RH 31%, 32 C. No active fire front. Forecast without further suppression: 3 ha in 60 min (range 3-3), 3 ha in 120 min (range 3-3), confidence high. Resources: 0 of 3 units tasked, 0 in reserve, 1.0 kL water used.","{""t_min"": 120, ""status"": ""extinguished"", ""affected_ha"": 3, ""burned_ha"": 3, ""burning_ha"": 0, ""protected_ha"": 4, ""no_suppression_now_ha"": 9, ""forecast_60_mean_ha"": 3, ""forecast_60_p10_ha"": 3, ""forecast_60_p90_ha"": 3, ""forecast_120_mean_ha"": 3, ""forecast_120_p10_ha"": 3, ""forecast_120_p90_ha"": 3, ""forecast_confidence"": ""high"", ""wind_ms"": 6, ""wind_from_deg"": 71, ""wind_from"": ""E"", ""rh_pct"": 31, ""temp_c"": 32, ""max_intensity_kw_m"": 0, ""units_deployed"": 0, ""units_total"": 3, ""units_reserve"": 0, ""water_kl"": 1.0, ""head_toward"": ""none"", ""priorities"": [], ""alerts"": []}"
+brief-2014,holdout,2014,simulated (Fireline physics + forecast),"Wildfire incident status at T+230 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 230
+- status: extinguished
+- affected_ha: 6
+- burned_ha: 6
+- burning_ha: 0
+- protected_ha: 34
+- no_suppression_now_ha: 48
+- forecast_60_mean_ha: 6
+- forecast_60_p10_ha: 6
+- forecast_60_p90_ha: 6
+- forecast_120_mean_ha: 6
+- forecast_120_p10_ha: 6
+- forecast_120_p90_ha: 6
+- forecast_confidence: high
+- wind_ms: 8
+- wind_from_deg: 96
+- wind_from: E
+- rh_pct: 30
+- temp_c: 28
+- max_intensity_kw_m: 0
+- units_deployed: 0
+- units_total: 5
+- units_reserve: 0
+- water_kl: 2.5
+- head_toward: none","SITREP T+230 min. Status: extinguished. Affected 6 ha (6 ha burned, 0 ha burning); without suppression it would be 48 ha, so 34 ha are protected so far. Weather: wind 8 m/s from E (96 deg), RH 30%, 28 C. No active fire front. Forecast without further suppression: 6 ha in 60 min (range 6-6), 6 ha in 120 min (range 6-6), confidence high. Resources: 0 of 5 units tasked, 0 in reserve, 2.5 kL water used.","{""t_min"": 230, ""status"": ""extinguished"", ""affected_ha"": 6, ""burned_ha"": 6, ""burning_ha"": 0, ""protected_ha"": 34, ""no_suppression_now_ha"": 48, ""forecast_60_mean_ha"": 6, ""forecast_60_p10_ha"": 6, ""forecast_60_p90_ha"": 6, ""forecast_120_mean_ha"": 6, ""forecast_120_p10_ha"": 6, ""forecast_120_p90_ha"": 6, ""forecast_confidence"": ""high"", ""wind_ms"": 8, ""wind_from_deg"": 96, ""wind_from"": ""E"", ""rh_pct"": 30, ""temp_c"": 28, ""max_intensity_kw_m"": 0, ""units_deployed"": 0, ""units_total"": 5, ""units_reserve"": 0, ""water_kl"": 2.5, ""head_toward"": ""none"", ""priorities"": [], ""alerts"": []}"
+brief-2015,holdout,2015,simulated (Fireline physics + forecast),"Wildfire incident status at T+110 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 110
+- status: spreading
+- affected_ha: 7
+- burned_ha: 0
+- burning_ha: 7
+- protected_ha: 0
+- no_suppression_now_ha: 7
+- forecast_60_mean_ha: 21
+- forecast_60_p10_ha: 17
+- forecast_60_p90_ha: 24
+- forecast_120_mean_ha: 36
+- forecast_120_p10_ha: 25
+- forecast_120_p90_ha: 44
+- forecast_confidence: medium
+- wind_ms: 5
+- wind_from_deg: 278
+- wind_from: W
+- rh_pct: 16
+- temp_c: 32
+- max_intensity_kw_m: 1955
+- units_deployed: 1
+- units_total: 5
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: E
+- priority: Peak intensity 1955 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 47, col 27 (11.3860 N, 76.6358 E)
+- priority: Priority zone 2: row 48, col 24 (11.3851 N, 76.6330 E)
+- alert: zone Z5 WATCH","SITREP T+110 min. Status: spreading. Affected 7 ha (0 ha burned, 7 ha burning); without suppression it would be 7 ha, so 0 ha are protected so far. Weather: wind 5 m/s from W (278 deg), RH 16%, 32 C. Fire head moving E; peak intensity 1955 kW/m. Forecast without further suppression: 21 ha in 60 min (range 17-24), 36 ha in 120 min (range 25-44), confidence medium. Resources: 1 of 5 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 1955 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 47, col 27 (11.3860 N, 76.6358 E); Priority zone 2: row 48, col 24 (11.3851 N, 76.6330 E). Alerts (simulated): Z5 WATCH.","{""t_min"": 110, ""status"": ""spreading"", ""affected_ha"": 7, ""burned_ha"": 0, ""burning_ha"": 7, ""protected_ha"": 0, ""no_suppression_now_ha"": 7, ""forecast_60_mean_ha"": 21, ""forecast_60_p10_ha"": 17, ""forecast_60_p90_ha"": 24, ""forecast_120_mean_ha"": 36, ""forecast_120_p10_ha"": 25, ""forecast_120_p90_ha"": 44, ""forecast_confidence"": ""medium"", ""wind_ms"": 5, ""wind_from_deg"": 278, ""wind_from"": ""W"", ""rh_pct"": 16, ""temp_c"": 32, ""max_intensity_kw_m"": 1955, ""units_deployed"": 1, ""units_total"": 5, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""E"", ""priorities"": [""Peak intensity 1955 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 47, col 27 (11.3860 N, 76.6358 E)"", ""Priority zone 2: row 48, col 24 (11.3851 N, 76.6330 E)""], ""alerts"": [{""zone"": ""Z5"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2016,holdout,2016,simulated (Fireline physics + forecast),"Wildfire incident status at T+140 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 140
+- status: extinguished
+- affected_ha: 5
+- burned_ha: 5
+- burning_ha: 0
+- protected_ha: 25
+- no_suppression_now_ha: 32
+- forecast_60_mean_ha: 5
+- forecast_60_p10_ha: 5
+- forecast_60_p90_ha: 5
+- forecast_120_mean_ha: 5
+- forecast_120_p10_ha: 5
+- forecast_120_p90_ha: 5
+- forecast_confidence: high
+- wind_ms: 6
+- wind_from_deg: 92
+- wind_from: E
+- rh_pct: 28
+- temp_c: 27
+- max_intensity_kw_m: 0
+- units_deployed: 0
+- units_total: 4
+- units_reserve: 0
+- water_kl: 1.0
+- head_toward: none","SITREP T+140 min. Status: extinguished. Affected 5 ha (5 ha burned, 0 ha burning); without suppression it would be 32 ha, so 25 ha are protected so far. Weather: wind 6 m/s from E (92 deg), RH 28%, 27 C. No active fire front. Forecast without further suppression: 5 ha in 60 min (range 5-5), 5 ha in 120 min (range 5-5), confidence high. Resources: 0 of 4 units tasked, 0 in reserve, 1.0 kL water used.","{""t_min"": 140, ""status"": ""extinguished"", ""affected_ha"": 5, ""burned_ha"": 5, ""burning_ha"": 0, ""protected_ha"": 25, ""no_suppression_now_ha"": 32, ""forecast_60_mean_ha"": 5, ""forecast_60_p10_ha"": 5, ""forecast_60_p90_ha"": 5, ""forecast_120_mean_ha"": 5, ""forecast_120_p10_ha"": 5, ""forecast_120_p90_ha"": 5, ""forecast_confidence"": ""high"", ""wind_ms"": 6, ""wind_from_deg"": 92, ""wind_from"": ""E"", ""rh_pct"": 28, ""temp_c"": 27, ""max_intensity_kw_m"": 0, ""units_deployed"": 0, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 1.0, ""head_toward"": ""none"", ""priorities"": [], ""alerts"": []}"
+brief-2017,holdout,2017,simulated (Fireline physics + forecast),"Wildfire incident status at T+180 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 180
+- status: spreading
+- affected_ha: 49
+- burned_ha: 12
+- burning_ha: 37
+- protected_ha: 7
+- no_suppression_now_ha: 56
+- forecast_60_mean_ha: 92
+- forecast_60_p10_ha: 86
+- forecast_60_p90_ha: 101
+- forecast_120_mean_ha: 144
+- forecast_120_p10_ha: 124
+- forecast_120_p90_ha: 169
+- forecast_confidence: high
+- wind_ms: 7
+- wind_from_deg: 293
+- wind_from: NW
+- rh_pct: 13
+- temp_c: 28
+- max_intensity_kw_m: 2744
+- units_deployed: 0
+- units_total: 4
+- units_reserve: 0
+- water_kl: 4.0
+- head_toward: SE
+- priority: Peak intensity 2744 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 31, col 44 (11.4004 N, 76.6515 E)
+- alert: zone Z4 WARNING ETA 82 min
+- alert: zone Z2 WATCH ETA 198 min
+- alert: zone Z3 WATCH
+- alert: zone Z6 WATCH","SITREP T+180 min. Status: spreading. Affected 49 ha (12 ha burned, 37 ha burning); without suppression it would be 56 ha, so 7 ha are protected so far. Weather: wind 7 m/s from NW (293 deg), RH 13%, 28 C. Fire head moving SE; peak intensity 2744 kW/m. Forecast without further suppression: 92 ha in 60 min (range 86-101), 144 ha in 120 min (range 124-169), confidence high. Resources: 0 of 4 units tasked, 0 in reserve, 4.0 kL water used. Priorities: Peak intensity 2744 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 31, col 44 (11.4004 N, 76.6515 E). Alerts (simulated): Z4 WARNING; Z2 WATCH; Z3 WATCH; Z6 WATCH.","{""t_min"": 180, ""status"": ""spreading"", ""affected_ha"": 49, ""burned_ha"": 12, ""burning_ha"": 37, ""protected_ha"": 7, ""no_suppression_now_ha"": 56, ""forecast_60_mean_ha"": 92, ""forecast_60_p10_ha"": 86, ""forecast_60_p90_ha"": 101, ""forecast_120_mean_ha"": 144, ""forecast_120_p10_ha"": 124, ""forecast_120_p90_ha"": 169, ""forecast_confidence"": ""high"", ""wind_ms"": 7, ""wind_from_deg"": 293, ""wind_from"": ""NW"", ""rh_pct"": 13, ""temp_c"": 28, ""max_intensity_kw_m"": 2744, ""units_deployed"": 0, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 4.0, ""head_toward"": ""SE"", ""priorities"": [""Peak intensity 2744 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 31, col 44 (11.4004 N, 76.6515 E)""], ""alerts"": [{""zone"": ""Z4"", ""level"": ""WARNING"", ""eta_min"": 82, ""fire_in_zone"": false}, {""zone"": ""Z2"", ""level"": ""WATCH"", ""eta_min"": 198, ""fire_in_zone"": false}, {""zone"": ""Z3"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}, {""zone"": ""Z6"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2018,holdout,2018,simulated (Fireline physics + forecast),"Wildfire incident status at T+100 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 100
+- status: spreading
+- affected_ha: 9
+- burned_ha: 1
+- burning_ha: 8
+- protected_ha: 0
+- no_suppression_now_ha: 9
+- forecast_60_mean_ha: 20
+- forecast_60_p10_ha: 17
+- forecast_60_p90_ha: 24
+- forecast_120_mean_ha: 43
+- forecast_120_p10_ha: 35
+- forecast_120_p90_ha: 59
+- forecast_confidence: medium
+- wind_ms: 5
+- wind_from_deg: 328
+- wind_from: NW
+- rh_pct: 15
+- temp_c: 32
+- max_intensity_kw_m: 1859
+- units_deployed: 0
+- units_total: 3
+- units_reserve: 0
+- water_kl: 0.5
+- head_toward: SE
+- priority: Peak intensity 1859 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 24, col 28 (11.4068 N, 76.6368 E)
+- priority: Priority zone 2: row 23, col 25 (11.4077 N, 76.6341 E)","SITREP T+100 min. Status: spreading. Affected 9 ha (1 ha burned, 8 ha burning); without suppression it would be 9 ha, so 0 ha are protected so far. Weather: wind 5 m/s from NW (328 deg), RH 15%, 32 C. Fire head moving SE; peak intensity 1859 kW/m. Forecast without further suppression: 20 ha in 60 min (range 17-24), 43 ha in 120 min (range 35-59), confidence medium. Resources: 0 of 3 units tasked, 0 in reserve, 0.5 kL water used. Priorities: Peak intensity 1859 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 24, col 28 (11.4068 N, 76.6368 E); Priority zone 2: row 23, col 25 (11.4077 N, 76.6341 E).","{""t_min"": 100, ""status"": ""spreading"", ""affected_ha"": 9, ""burned_ha"": 1, ""burning_ha"": 8, ""protected_ha"": 0, ""no_suppression_now_ha"": 9, ""forecast_60_mean_ha"": 20, ""forecast_60_p10_ha"": 17, ""forecast_60_p90_ha"": 24, ""forecast_120_mean_ha"": 43, ""forecast_120_p10_ha"": 35, ""forecast_120_p90_ha"": 59, ""forecast_confidence"": ""medium"", ""wind_ms"": 5, ""wind_from_deg"": 328, ""wind_from"": ""NW"", ""rh_pct"": 15, ""temp_c"": 32, ""max_intensity_kw_m"": 1859, ""units_deployed"": 0, ""units_total"": 3, ""units_reserve"": 0, ""water_kl"": 0.5, ""head_toward"": ""SE"", ""priorities"": [""Peak intensity 1859 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 24, col 28 (11.4068 N, 76.6368 E)"", ""Priority zone 2: row 23, col 25 (11.4077 N, 76.6341 E)""], ""alerts"": []}"
+brief-2019,holdout,2019,simulated (Fireline physics + forecast),"Wildfire incident status at T+160 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 160
+- status: spreading
+- affected_ha: 36
+- burned_ha: 0
+- burning_ha: 36
+- protected_ha: 0
+- no_suppression_now_ha: 36
+- forecast_60_mean_ha: 70
+- forecast_60_p10_ha: 63
+- forecast_60_p90_ha: 79
+- forecast_120_mean_ha: 111
+- forecast_120_p10_ha: 93
+- forecast_120_p90_ha: 138
+- forecast_confidence: medium
+- wind_ms: 7
+- wind_from_deg: 14
+- wind_from: N
+- rh_pct: 17
+- temp_c: 32
+- max_intensity_kw_m: 2470
+- units_deployed: 1
+- units_total: 2
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: S
+- priority: Peak intensity 2470 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 26, col 22 (11.4050 N, 76.6313 E)","SITREP T+160 min. Status: spreading. Affected 36 ha (0 ha burned, 36 ha burning); without suppression it would be 36 ha, so 0 ha are protected so far. Weather: wind 7 m/s from N (14 deg), RH 17%, 32 C. Fire head moving S; peak intensity 2470 kW/m. Forecast without further suppression: 70 ha in 60 min (range 63-79), 111 ha in 120 min (range 93-138), confidence medium. Resources: 1 of 2 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 2470 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 26, col 22 (11.4050 N, 76.6313 E).","{""t_min"": 160, ""status"": ""spreading"", ""affected_ha"": 36, ""burned_ha"": 0, ""burning_ha"": 36, ""protected_ha"": 0, ""no_suppression_now_ha"": 36, ""forecast_60_mean_ha"": 70, ""forecast_60_p10_ha"": 63, ""forecast_60_p90_ha"": 79, ""forecast_120_mean_ha"": 111, ""forecast_120_p10_ha"": 93, ""forecast_120_p90_ha"": 138, ""forecast_confidence"": ""medium"", ""wind_ms"": 7, ""wind_from_deg"": 14, ""wind_from"": ""N"", ""rh_pct"": 17, ""temp_c"": 32, ""max_intensity_kw_m"": 2470, ""units_deployed"": 1, ""units_total"": 2, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""S"", ""priorities"": [""Peak intensity 2470 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 26, col 22 (11.4050 N, 76.6313 E)""], ""alerts"": []}"
+brief-2020,holdout,2020,simulated (Fireline physics + forecast),"Wildfire incident status at T+180 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 180
+- status: spreading
+- affected_ha: 56
+- burned_ha: 30
+- burning_ha: 26
+- protected_ha: 29
+- no_suppression_now_ha: 97
+- forecast_60_mean_ha: 67
+- forecast_60_p10_ha: 64
+- forecast_60_p90_ha: 72
+- forecast_120_mean_ha: 94
+- forecast_120_p10_ha: 77
+- forecast_120_p90_ha: 114
+- forecast_confidence: medium
+- wind_ms: 7
+- wind_from_deg: 311
+- wind_from: NW
+- rh_pct: 20
+- temp_c: 30
+- max_intensity_kw_m: 2612
+- units_deployed: 0
+- units_total: 3
+- units_reserve: 0
+- water_kl: 5.0
+- head_toward: SE
+- priority: Peak intensity 2612 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 8, col 22 (11.4213 N, 76.6314 E)
+- priority: Priority zone 2: row 15, col 20 (11.4150 N, 76.6296 E)
+- priority: Priority zone 3: row 6, col 18 (11.4231 N, 76.6278 E)","SITREP T+180 min. Status: spreading. Affected 56 ha (30 ha burned, 26 ha burning); without suppression it would be 97 ha, so 29 ha are protected so far. Weather: wind 7 m/s from NW (311 deg), RH 20%, 30 C. Fire head moving SE; peak intensity 2612 kW/m. Forecast without further suppression: 67 ha in 60 min (range 64-72), 94 ha in 120 min (range 77-114), confidence medium. Resources: 0 of 3 units tasked, 0 in reserve, 5.0 kL water used. Priorities: Peak intensity 2612 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 8, col 22 (11.4213 N, 76.6314 E); Priority zone 2: row 15, col 20 (11.4150 N, 76.6296 E); Priority zone 3: row 6, col 18 (11.4231 N, 76.6278 E).","{""t_min"": 180, ""status"": ""spreading"", ""affected_ha"": 56, ""burned_ha"": 30, ""burning_ha"": 26, ""protected_ha"": 29, ""no_suppression_now_ha"": 97, ""forecast_60_mean_ha"": 67, ""forecast_60_p10_ha"": 64, ""forecast_60_p90_ha"": 72, ""forecast_120_mean_ha"": 94, ""forecast_120_p10_ha"": 77, ""forecast_120_p90_ha"": 114, ""forecast_confidence"": ""medium"", ""wind_ms"": 7, ""wind_from_deg"": 311, ""wind_from"": ""NW"", ""rh_pct"": 20, ""temp_c"": 30, ""max_intensity_kw_m"": 2612, ""units_deployed"": 0, ""units_total"": 3, ""units_reserve"": 0, ""water_kl"": 5.0, ""head_toward"": ""SE"", ""priorities"": [""Peak intensity 2612 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 8, col 22 (11.4213 N, 76.6314 E)"", ""Priority zone 2: row 15, col 20 (11.4150 N, 76.6296 E)"", ""Priority zone 3: row 6, col 18 (11.4231 N, 76.6278 E)""], ""alerts"": []}"
+brief-2021,holdout,2021,simulated (Fireline physics + forecast),"Wildfire incident status at T+280 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 280
+- status: spreading
+- affected_ha: 88
+- burned_ha: 9
+- burning_ha: 79
+- protected_ha: 4
+- no_suppression_now_ha: 96
+- forecast_60_mean_ha: 133
+- forecast_60_p10_ha: 120
+- forecast_60_p90_ha: 148
+- forecast_120_mean_ha: 198
+- forecast_120_p10_ha: 154
+- forecast_120_p90_ha: 258
+- forecast_confidence: medium
+- wind_ms: 10
+- wind_from_deg: 117
+- wind_from: SE
+- rh_pct: 26
+- temp_c: 27
+- max_intensity_kw_m: 3575
+- units_deployed: 0
+- units_total: 6
+- units_reserve: 0
+- water_kl: 4.5
+- head_toward: NW
+- priority: Peak intensity 3575 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 38, col 26 (11.3941 N, 76.6349 E)
+- priority: Priority zone 2: row 46, col 30 (11.3869 N, 76.6386 E)
+- alert: zone Z5 EVACUATE (fire in zone)","SITREP T+280 min. Status: spreading. Affected 88 ha (9 ha burned, 79 ha burning); without suppression it would be 96 ha, so 4 ha are protected so far. Weather: wind 10 m/s from SE (117 deg), RH 26%, 27 C. Fire head moving NW; peak intensity 3575 kW/m. Forecast without further suppression: 133 ha in 60 min (range 120-148), 198 ha in 120 min (range 154-258), confidence medium. Resources: 0 of 6 units tasked, 0 in reserve, 4.5 kL water used. Priorities: Peak intensity 3575 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 38, col 26 (11.3941 N, 76.6349 E); Priority zone 2: row 46, col 30 (11.3869 N, 76.6386 E). Alerts (simulated): Z5 EVACUATE.","{""t_min"": 280, ""status"": ""spreading"", ""affected_ha"": 88, ""burned_ha"": 9, ""burning_ha"": 79, ""protected_ha"": 4, ""no_suppression_now_ha"": 96, ""forecast_60_mean_ha"": 133, ""forecast_60_p10_ha"": 120, ""forecast_60_p90_ha"": 148, ""forecast_120_mean_ha"": 198, ""forecast_120_p10_ha"": 154, ""forecast_120_p90_ha"": 258, ""forecast_confidence"": ""medium"", ""wind_ms"": 10, ""wind_from_deg"": 117, ""wind_from"": ""SE"", ""rh_pct"": 26, ""temp_c"": 27, ""max_intensity_kw_m"": 3575, ""units_deployed"": 0, ""units_total"": 6, ""units_reserve"": 0, ""water_kl"": 4.5, ""head_toward"": ""NW"", ""priorities"": [""Peak intensity 3575 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 38, col 26 (11.3941 N, 76.6349 E)"", ""Priority zone 2: row 46, col 30 (11.3869 N, 76.6386 E)""], ""alerts"": [{""zone"": ""Z5"", ""level"": ""EVACUATE"", ""eta_min"": 0, ""fire_in_zone"": true}]}"
+brief-2022,holdout,2022,simulated (Fireline physics + forecast),"Wildfire incident status at T+80 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 80
+- status: spreading
+- affected_ha: 15
+- burned_ha: 6
+- burning_ha: 9
+- protected_ha: 0
+- no_suppression_now_ha: 15
+- forecast_60_mean_ha: 31
+- forecast_60_p10_ha: 23
+- forecast_60_p90_ha: 40
+- forecast_120_mean_ha: 51
+- forecast_120_p10_ha: 33
+- forecast_120_p90_ha: 71
+- forecast_confidence: low
+- wind_ms: 5
+- wind_from_deg: 220
+- wind_from: SW
+- rh_pct: 27
+- temp_c: 24
+- max_intensity_kw_m: 1383
+- units_deployed: 1
+- units_total: 4
+- units_reserve: 0
+- water_kl: 1.0
+- head_toward: NE
+- priority: Peak intensity 1383 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 38, col 53 (11.3940 N, 76.6597 E)
+- priority: Priority zone 2: row 41, col 58 (11.3913 N, 76.6642 E)
+- alert: zone Z3 WATCH","SITREP T+80 min. Status: spreading. Affected 15 ha (6 ha burned, 9 ha burning); without suppression it would be 15 ha, so 0 ha are protected so far. Weather: wind 5 m/s from SW (220 deg), RH 27%, 24 C. Fire head moving NE; peak intensity 1383 kW/m. Forecast without further suppression: 31 ha in 60 min (range 23-40), 51 ha in 120 min (range 33-71), confidence low. Resources: 1 of 4 units tasked, 0 in reserve, 1.0 kL water used. Priorities: Peak intensity 1383 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 38, col 53 (11.3940 N, 76.6597 E); Priority zone 2: row 41, col 58 (11.3913 N, 76.6642 E). Alerts (simulated): Z3 WATCH.","{""t_min"": 80, ""status"": ""spreading"", ""affected_ha"": 15, ""burned_ha"": 6, ""burning_ha"": 9, ""protected_ha"": 0, ""no_suppression_now_ha"": 15, ""forecast_60_mean_ha"": 31, ""forecast_60_p10_ha"": 23, ""forecast_60_p90_ha"": 40, ""forecast_120_mean_ha"": 51, ""forecast_120_p10_ha"": 33, ""forecast_120_p90_ha"": 71, ""forecast_confidence"": ""low"", ""wind_ms"": 5, ""wind_from_deg"": 220, ""wind_from"": ""SW"", ""rh_pct"": 27, ""temp_c"": 24, ""max_intensity_kw_m"": 1383, ""units_deployed"": 1, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 1.0, ""head_toward"": ""NE"", ""priorities"": [""Peak intensity 1383 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 38, col 53 (11.3940 N, 76.6597 E)"", ""Priority zone 2: row 41, col 58 (11.3913 N, 76.6642 E)""], ""alerts"": [{""zone"": ""Z3"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2023,holdout,2023,simulated (Fireline physics + forecast),"Wildfire incident status at T+110 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 110
+- status: spreading
+- affected_ha: 6
+- burned_ha: 0
+- burning_ha: 6
+- protected_ha: 0
+- no_suppression_now_ha: 6
+- forecast_60_mean_ha: 14
+- forecast_60_p10_ha: 11
+- forecast_60_p90_ha: 17
+- forecast_120_mean_ha: 25
+- forecast_120_p10_ha: 18
+- forecast_120_p90_ha: 36
+- forecast_confidence: medium
+- wind_ms: 5
+- wind_from_deg: 41
+- wind_from: NE
+- rh_pct: 28
+- temp_c: 28
+- max_intensity_kw_m: 1683
+- units_deployed: 0
+- units_total: 2
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: SW
+- priority: Peak intensity 1683 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 32, col 53 (11.3994 N, 76.6597 E)","SITREP T+110 min. Status: spreading. Affected 6 ha (0 ha burned, 6 ha burning); without suppression it would be 6 ha, so 0 ha are protected so far. Weather: wind 5 m/s from NE (41 deg), RH 28%, 28 C. Fire head moving SW; peak intensity 1683 kW/m. Forecast without further suppression: 14 ha in 60 min (range 11-17), 25 ha in 120 min (range 18-36), confidence medium. Resources: 0 of 2 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 1683 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 32, col 53 (11.3994 N, 76.6597 E).","{""t_min"": 110, ""status"": ""spreading"", ""affected_ha"": 6, ""burned_ha"": 0, ""burning_ha"": 6, ""protected_ha"": 0, ""no_suppression_now_ha"": 6, ""forecast_60_mean_ha"": 14, ""forecast_60_p10_ha"": 11, ""forecast_60_p90_ha"": 17, ""forecast_120_mean_ha"": 25, ""forecast_120_p10_ha"": 18, ""forecast_120_p90_ha"": 36, ""forecast_confidence"": ""medium"", ""wind_ms"": 5, ""wind_from_deg"": 41, ""wind_from"": ""NE"", ""rh_pct"": 28, ""temp_c"": 28, ""max_intensity_kw_m"": 1683, ""units_deployed"": 0, ""units_total"": 2, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""SW"", ""priorities"": [""Peak intensity 1683 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 32, col 53 (11.3994 N, 76.6597 E)""], ""alerts"": []}"
+brief-2024,holdout,2024,simulated (Fireline physics + forecast),"Wildfire incident status at T+110 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 110
+- status: spreading
+- affected_ha: 26
+- burned_ha: 10
+- burning_ha: 16
+- protected_ha: 0
+- no_suppression_now_ha: 26
+- forecast_60_mean_ha: 42
+- forecast_60_p10_ha: 36
+- forecast_60_p90_ha: 53
+- forecast_120_mean_ha: 62
+- forecast_120_p10_ha: 45
+- forecast_120_p90_ha: 96
+- forecast_confidence: low
+- wind_ms: 5
+- wind_from_deg: 111
+- wind_from: E
+- rh_pct: 35
+- temp_c: 30
+- max_intensity_kw_m: 1374
+- units_deployed: 1
+- units_total: 3
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: NW
+- priority: Peak intensity 1374 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 15, col 4 (11.4151 N, 76.6149 E)
+- priority: Priority zone 2: row 15, col 8 (11.4150 N, 76.6186 E)
+- priority: Priority zone 3: row 21, col 7 (11.4096 N, 76.6176 E)","SITREP T+110 min. Status: spreading. Affected 26 ha (10 ha burned, 16 ha burning); without suppression it would be 26 ha, so 0 ha are protected so far. Weather: wind 5 m/s from E (111 deg), RH 35%, 30 C. Fire head moving NW; peak intensity 1374 kW/m. Forecast without further suppression: 42 ha in 60 min (range 36-53), 62 ha in 120 min (range 45-96), confidence low. Resources: 1 of 3 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 1374 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 15, col 4 (11.4151 N, 76.6149 E); Priority zone 2: row 15, col 8 (11.4150 N, 76.6186 E); Priority zone 3: row 21, col 7 (11.4096 N, 76.6176 E).","{""t_min"": 110, ""status"": ""spreading"", ""affected_ha"": 26, ""burned_ha"": 10, ""burning_ha"": 16, ""protected_ha"": 0, ""no_suppression_now_ha"": 26, ""forecast_60_mean_ha"": 42, ""forecast_60_p10_ha"": 36, ""forecast_60_p90_ha"": 53, ""forecast_120_mean_ha"": 62, ""forecast_120_p10_ha"": 45, ""forecast_120_p90_ha"": 96, ""forecast_confidence"": ""low"", ""wind_ms"": 5, ""wind_from_deg"": 111, ""wind_from"": ""E"", ""rh_pct"": 35, ""temp_c"": 30, ""max_intensity_kw_m"": 1374, ""units_deployed"": 1, ""units_total"": 3, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""NW"", ""priorities"": [""Peak intensity 1374 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 15, col 4 (11.4151 N, 76.6149 E)"", ""Priority zone 2: row 15, col 8 (11.4150 N, 76.6186 E)"", ""Priority zone 3: row 21, col 7 (11.4096 N, 76.6176 E)""], ""alerts"": []}"
+brief-2025,holdout,2025,simulated (Fireline physics + forecast),"Wildfire incident status at T+150 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 150
+- status: extinguished
+- affected_ha: 3
+- burned_ha: 3
+- burning_ha: 0
+- protected_ha: 9
+- no_suppression_now_ha: 19
+- forecast_60_mean_ha: 3
+- forecast_60_p10_ha: 3
+- forecast_60_p90_ha: 3
+- forecast_120_mean_ha: 3
+- forecast_120_p10_ha: 3
+- forecast_120_p90_ha: 3
+- forecast_confidence: high
+- wind_ms: 6
+- wind_from_deg: 298
+- wind_from: NW
+- rh_pct: 34
+- temp_c: 31
+- max_intensity_kw_m: 0
+- units_deployed: 0
+- units_total: 5
+- units_reserve: 0
+- water_kl: 2.0
+- head_toward: none","SITREP T+150 min. Status: extinguished. Affected 3 ha (3 ha burned, 0 ha burning); without suppression it would be 19 ha, so 9 ha are protected so far. Weather: wind 6 m/s from NW (298 deg), RH 34%, 31 C. No active fire front. Forecast without further suppression: 3 ha in 60 min (range 3-3), 3 ha in 120 min (range 3-3), confidence high. Resources: 0 of 5 units tasked, 0 in reserve, 2.0 kL water used.","{""t_min"": 150, ""status"": ""extinguished"", ""affected_ha"": 3, ""burned_ha"": 3, ""burning_ha"": 0, ""protected_ha"": 9, ""no_suppression_now_ha"": 19, ""forecast_60_mean_ha"": 3, ""forecast_60_p10_ha"": 3, ""forecast_60_p90_ha"": 3, ""forecast_120_mean_ha"": 3, ""forecast_120_p10_ha"": 3, ""forecast_120_p90_ha"": 3, ""forecast_confidence"": ""high"", ""wind_ms"": 6, ""wind_from_deg"": 298, ""wind_from"": ""NW"", ""rh_pct"": 34, ""temp_c"": 31, ""max_intensity_kw_m"": 0, ""units_deployed"": 0, ""units_total"": 5, ""units_reserve"": 0, ""water_kl"": 2.0, ""head_toward"": ""none"", ""priorities"": [], ""alerts"": []}"
+brief-2026,holdout,2026,simulated (Fireline physics + forecast),"Wildfire incident status at T+210 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 210
+- status: spreading
+- affected_ha: 64
+- burned_ha: 2
+- burning_ha: 62
+- protected_ha: 1
+- no_suppression_now_ha: 67
+- forecast_60_mean_ha: 104
+- forecast_60_p10_ha: 97
+- forecast_60_p90_ha: 112
+- forecast_120_mean_ha: 160
+- forecast_120_p10_ha: 133
+- forecast_120_p90_ha: 189
+- forecast_confidence: medium
+- wind_ms: 8
+- wind_from_deg: 168
+- wind_from: S
+- rh_pct: 20
+- temp_c: 27
+- max_intensity_kw_m: 2916
+- units_deployed: 1
+- units_total: 4
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: N
+- priority: Peak intensity 2916 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 41, col 26 (11.3914 N, 76.6349 E)
+- alert: zone Z5 WATCH ETA 160 min","SITREP T+210 min. Status: spreading. Affected 64 ha (2 ha burned, 62 ha burning); without suppression it would be 67 ha, so 1 ha are protected so far. Weather: wind 8 m/s from S (168 deg), RH 20%, 27 C. Fire head moving N; peak intensity 2916 kW/m. Forecast without further suppression: 104 ha in 60 min (range 97-112), 160 ha in 120 min (range 133-189), confidence medium. Resources: 1 of 4 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 2916 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 41, col 26 (11.3914 N, 76.6349 E). Alerts (simulated): Z5 WATCH.","{""t_min"": 210, ""status"": ""spreading"", ""affected_ha"": 64, ""burned_ha"": 2, ""burning_ha"": 62, ""protected_ha"": 1, ""no_suppression_now_ha"": 67, ""forecast_60_mean_ha"": 104, ""forecast_60_p10_ha"": 97, ""forecast_60_p90_ha"": 112, ""forecast_120_mean_ha"": 160, ""forecast_120_p10_ha"": 133, ""forecast_120_p90_ha"": 189, ""forecast_confidence"": ""medium"", ""wind_ms"": 8, ""wind_from_deg"": 168, ""wind_from"": ""S"", ""rh_pct"": 20, ""temp_c"": 27, ""max_intensity_kw_m"": 2916, ""units_deployed"": 1, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""N"", ""priorities"": [""Peak intensity 2916 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 41, col 26 (11.3914 N, 76.6349 E)""], ""alerts"": [{""zone"": ""Z5"", ""level"": ""WATCH"", ""eta_min"": 160, ""fire_in_zone"": false}]}"
+brief-2027,holdout,2027,simulated (Fireline physics + forecast),"Wildfire incident status at T+150 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 150
+- status: spreading
+- affected_ha: 33
+- burned_ha: 7
+- burning_ha: 26
+- protected_ha: 0
+- no_suppression_now_ha: 33
+- forecast_60_mean_ha: 53
+- forecast_60_p10_ha: 49
+- forecast_60_p90_ha: 59
+- forecast_120_mean_ha: 79
+- forecast_120_p10_ha: 64
+- forecast_120_p90_ha: 93
+- forecast_confidence: medium
+- wind_ms: 6
+- wind_from_deg: 30
+- wind_from: NE
+- rh_pct: 22
+- temp_c: 28
+- max_intensity_kw_m: 2234
+- units_deployed: 0
+- units_total: 3
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: SW
+- priority: Peak intensity 2234 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 44, col 8 (11.3888 N, 76.6184 E)
+- priority: Priority zone 2: row 41, col 12 (11.3915 N, 76.6221 E)","SITREP T+150 min. Status: spreading. Affected 33 ha (7 ha burned, 26 ha burning); without suppression it would be 33 ha, so 0 ha are protected so far. Weather: wind 6 m/s from NE (30 deg), RH 22%, 28 C. Fire head moving SW; peak intensity 2234 kW/m. Forecast without further suppression: 53 ha in 60 min (range 49-59), 79 ha in 120 min (range 64-93), confidence medium. Resources: 0 of 3 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 2234 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 44, col 8 (11.3888 N, 76.6184 E); Priority zone 2: row 41, col 12 (11.3915 N, 76.6221 E).","{""t_min"": 150, ""status"": ""spreading"", ""affected_ha"": 33, ""burned_ha"": 7, ""burning_ha"": 26, ""protected_ha"": 0, ""no_suppression_now_ha"": 33, ""forecast_60_mean_ha"": 53, ""forecast_60_p10_ha"": 49, ""forecast_60_p90_ha"": 59, ""forecast_120_mean_ha"": 79, ""forecast_120_p10_ha"": 64, ""forecast_120_p90_ha"": 93, ""forecast_confidence"": ""medium"", ""wind_ms"": 6, ""wind_from_deg"": 30, ""wind_from"": ""NE"", ""rh_pct"": 22, ""temp_c"": 28, ""max_intensity_kw_m"": 2234, ""units_deployed"": 0, ""units_total"": 3, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""SW"", ""priorities"": [""Peak intensity 2234 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 44, col 8 (11.3888 N, 76.6184 E)"", ""Priority zone 2: row 41, col 12 (11.3915 N, 76.6221 E)""], ""alerts"": []}"
+brief-2028,holdout,2028,simulated (Fireline physics + forecast),"Wildfire incident status at T+200 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 200
+- status: spreading
+- affected_ha: 74
+- burned_ha: 13
+- burning_ha: 61
+- protected_ha: 2
+- no_suppression_now_ha: 76
+- forecast_60_mean_ha: 116
+- forecast_60_p10_ha: 106
+- forecast_60_p90_ha: 125
+- forecast_120_mean_ha: 164
+- forecast_120_p10_ha: 142
+- forecast_120_p90_ha: 189
+- forecast_confidence: medium
+- wind_ms: 8
+- wind_from_deg: 170
+- wind_from: S
+- rh_pct: 31
+- temp_c: 32
+- max_intensity_kw_m: 2467
+- units_deployed: 1
+- units_total: 4
+- units_reserve: 0
+- water_kl: 2.0
+- head_toward: N
+- priority: Peak intensity 2467 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 28, col 40 (11.4031 N, 76.6478 E)
+- alert: zone Z4 EVACUATE (fire in zone)","SITREP T+200 min. Status: spreading. Affected 74 ha (13 ha burned, 61 ha burning); without suppression it would be 76 ha, so 2 ha are protected so far. Weather: wind 8 m/s from S (170 deg), RH 31%, 32 C. Fire head moving N; peak intensity 2467 kW/m. Forecast without further suppression: 116 ha in 60 min (range 106-125), 164 ha in 120 min (range 142-189), confidence medium. Resources: 1 of 4 units tasked, 0 in reserve, 2.0 kL water used. Priorities: Peak intensity 2467 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 28, col 40 (11.4031 N, 76.6478 E). Alerts (simulated): Z4 EVACUATE.","{""t_min"": 200, ""status"": ""spreading"", ""affected_ha"": 74, ""burned_ha"": 13, ""burning_ha"": 61, ""protected_ha"": 2, ""no_suppression_now_ha"": 76, ""forecast_60_mean_ha"": 116, ""forecast_60_p10_ha"": 106, ""forecast_60_p90_ha"": 125, ""forecast_120_mean_ha"": 164, ""forecast_120_p10_ha"": 142, ""forecast_120_p90_ha"": 189, ""forecast_confidence"": ""medium"", ""wind_ms"": 8, ""wind_from_deg"": 170, ""wind_from"": ""S"", ""rh_pct"": 31, ""temp_c"": 32, ""max_intensity_kw_m"": 2467, ""units_deployed"": 1, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 2.0, ""head_toward"": ""N"", ""priorities"": [""Peak intensity 2467 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 28, col 40 (11.4031 N, 76.6478 E)""], ""alerts"": [{""zone"": ""Z4"", ""level"": ""EVACUATE"", ""eta_min"": 0, ""fire_in_zone"": true}]}"
+brief-2029,holdout,2029,simulated (Fireline physics + forecast),"Wildfire incident status at T+60 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 60
+- status: spreading
+- affected_ha: 2
+- burned_ha: 0
+- burning_ha: 2
+- protected_ha: 0
+- no_suppression_now_ha: 2
+- forecast_60_mean_ha: 13
+- forecast_60_p10_ha: 6
+- forecast_60_p90_ha: 18
+- forecast_120_mean_ha: 33
+- forecast_120_p10_ha: 18
+- forecast_120_p90_ha: 42
+- forecast_confidence: medium
+- wind_ms: 4
+- wind_from_deg: 150
+- wind_from: SE
+- rh_pct: 24
+- temp_c: 30
+- max_intensity_kw_m: 1450
+- units_deployed: 0
+- units_total: 4
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: NW
+- priority: Peak intensity 1450 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 18, col 8 (11.4123 N, 76.6185 E)","SITREP T+60 min. Status: spreading. Affected 2 ha (0 ha burned, 2 ha burning); without suppression it would be 2 ha, so 0 ha are protected so far. Weather: wind 4 m/s from SE (150 deg), RH 24%, 30 C. Fire head moving NW; peak intensity 1450 kW/m. Forecast without further suppression: 13 ha in 60 min (range 6-18), 33 ha in 120 min (range 18-42), confidence medium. Resources: 0 of 4 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 1450 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 18, col 8 (11.4123 N, 76.6185 E).","{""t_min"": 60, ""status"": ""spreading"", ""affected_ha"": 2, ""burned_ha"": 0, ""burning_ha"": 2, ""protected_ha"": 0, ""no_suppression_now_ha"": 2, ""forecast_60_mean_ha"": 13, ""forecast_60_p10_ha"": 6, ""forecast_60_p90_ha"": 18, ""forecast_120_mean_ha"": 33, ""forecast_120_p10_ha"": 18, ""forecast_120_p90_ha"": 42, ""forecast_confidence"": ""medium"", ""wind_ms"": 4, ""wind_from_deg"": 150, ""wind_from"": ""SE"", ""rh_pct"": 24, ""temp_c"": 30, ""max_intensity_kw_m"": 1450, ""units_deployed"": 0, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""NW"", ""priorities"": [""Peak intensity 1450 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 18, col 8 (11.4123 N, 76.6185 E)""], ""alerts"": []}"
+brief-2030,holdout,2030,simulated (Fireline physics + forecast),"Wildfire incident status at T+250 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 250
+- status: spreading
+- affected_ha: 117
+- burned_ha: 74
+- burning_ha: 43
+- protected_ha: 3
+- no_suppression_now_ha: 120
+- forecast_60_mean_ha: 129
+- forecast_60_p10_ha: 120
+- forecast_60_p90_ha: 135
+- forecast_120_mean_ha: 137
+- forecast_120_p10_ha: 127
+- forecast_120_p90_ha: 146
+- forecast_confidence: medium
+- wind_ms: 9
+- wind_from_deg: 238
+- wind_from: SW
+- rh_pct: 15
+- temp_c: 27
+- max_intensity_kw_m: 3237
+- units_deployed: 0
+- units_total: 2
+- units_reserve: 0
+- water_kl: 1.5
+- head_toward: NE
+- priority: Peak intensity 3237 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 2, col 28 (11.4267 N, 76.6369 E)
+- priority: Priority zone 2: row 9, col 25 (11.4204 N, 76.6342 E)","SITREP T+250 min. Status: spreading. Affected 117 ha (74 ha burned, 43 ha burning); without suppression it would be 120 ha, so 3 ha are protected so far. Weather: wind 9 m/s from SW (238 deg), RH 15%, 27 C. Fire head moving NE; peak intensity 3237 kW/m. Forecast without further suppression: 129 ha in 60 min (range 120-135), 137 ha in 120 min (range 127-146), confidence medium. Resources: 0 of 2 units tasked, 0 in reserve, 1.5 kL water used. Priorities: Peak intensity 3237 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 2, col 28 (11.4267 N, 76.6369 E); Priority zone 2: row 9, col 25 (11.4204 N, 76.6342 E).","{""t_min"": 250, ""status"": ""spreading"", ""affected_ha"": 117, ""burned_ha"": 74, ""burning_ha"": 43, ""protected_ha"": 3, ""no_suppression_now_ha"": 120, ""forecast_60_mean_ha"": 129, ""forecast_60_p10_ha"": 120, ""forecast_60_p90_ha"": 135, ""forecast_120_mean_ha"": 137, ""forecast_120_p10_ha"": 127, ""forecast_120_p90_ha"": 146, ""forecast_confidence"": ""medium"", ""wind_ms"": 9, ""wind_from_deg"": 238, ""wind_from"": ""SW"", ""rh_pct"": 15, ""temp_c"": 27, ""max_intensity_kw_m"": 3237, ""units_deployed"": 0, ""units_total"": 2, ""units_reserve"": 0, ""water_kl"": 1.5, ""head_toward"": ""NE"", ""priorities"": [""Peak intensity 3237 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 2, col 28 (11.4267 N, 76.6369 E)"", ""Priority zone 2: row 9, col 25 (11.4204 N, 76.6342 E)""], ""alerts"": []}"
+brief-2031,holdout,2031,simulated (Fireline physics + forecast),"Wildfire incident status at T+180 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 180
+- status: spreading
+- affected_ha: 24
+- burned_ha: 2
+- burning_ha: 22
+- protected_ha: 3
+- no_suppression_now_ha: 27
+- forecast_60_mean_ha: 38
+- forecast_60_p10_ha: 34
+- forecast_60_p90_ha: 41
+- forecast_120_mean_ha: 53
+- forecast_120_p10_ha: 44
+- forecast_120_p90_ha: 62
+- forecast_confidence: medium
+- wind_ms: 7
+- wind_from_deg: 334
+- wind_from: NW
+- rh_pct: 24
+- temp_c: 29
+- max_intensity_kw_m: 2401
+- units_deployed: 1
+- units_total: 4
+- units_reserve: 0
+- water_kl: 1.5
+- head_toward: SE
+- priority: Peak intensity 2401 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 42, col 32 (11.3905 N, 76.6404 E)
+- alert: zone Z5 EVACUATE ETA 30 min","SITREP T+180 min. Status: spreading. Affected 24 ha (2 ha burned, 22 ha burning); without suppression it would be 27 ha, so 3 ha are protected so far. Weather: wind 7 m/s from NW (334 deg), RH 24%, 29 C. Fire head moving SE; peak intensity 2401 kW/m. Forecast without further suppression: 38 ha in 60 min (range 34-41), 53 ha in 120 min (range 44-62), confidence medium. Resources: 1 of 4 units tasked, 0 in reserve, 1.5 kL water used. Priorities: Peak intensity 2401 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 42, col 32 (11.3905 N, 76.6404 E). Alerts (simulated): Z5 EVACUATE.","{""t_min"": 180, ""status"": ""spreading"", ""affected_ha"": 24, ""burned_ha"": 2, ""burning_ha"": 22, ""protected_ha"": 3, ""no_suppression_now_ha"": 27, ""forecast_60_mean_ha"": 38, ""forecast_60_p10_ha"": 34, ""forecast_60_p90_ha"": 41, ""forecast_120_mean_ha"": 53, ""forecast_120_p10_ha"": 44, ""forecast_120_p90_ha"": 62, ""forecast_confidence"": ""medium"", ""wind_ms"": 7, ""wind_from_deg"": 334, ""wind_from"": ""NW"", ""rh_pct"": 24, ""temp_c"": 29, ""max_intensity_kw_m"": 2401, ""units_deployed"": 1, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 1.5, ""head_toward"": ""SE"", ""priorities"": [""Peak intensity 2401 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 42, col 32 (11.3905 N, 76.6404 E)""], ""alerts"": [{""zone"": ""Z5"", ""level"": ""EVACUATE"", ""eta_min"": 30, ""fire_in_zone"": false}]}"
+brief-2032,holdout,2032,simulated (Fireline physics + forecast),"Wildfire incident status at T+200 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 200
+- status: extinguished
+- affected_ha: 11
+- burned_ha: 11
+- burning_ha: 0
+- protected_ha: 23
+- no_suppression_now_ha: 48
+- forecast_60_mean_ha: 11
+- forecast_60_p10_ha: 11
+- forecast_60_p90_ha: 11
+- forecast_120_mean_ha: 11
+- forecast_120_p10_ha: 11
+- forecast_120_p90_ha: 11
+- forecast_confidence: high
+- wind_ms: 8
+- wind_from_deg: 260
+- wind_from: W
+- rh_pct: 15
+- temp_c: 32
+- max_intensity_kw_m: 0
+- units_deployed: 0
+- units_total: 4
+- units_reserve: 0
+- water_kl: 6.0
+- head_toward: none","SITREP T+200 min. Status: extinguished. Affected 11 ha (11 ha burned, 0 ha burning); without suppression it would be 48 ha, so 23 ha are protected so far. Weather: wind 8 m/s from W (260 deg), RH 15%, 32 C. No active fire front. Forecast without further suppression: 11 ha in 60 min (range 11-11), 11 ha in 120 min (range 11-11), confidence high. Resources: 0 of 4 units tasked, 0 in reserve, 6.0 kL water used.","{""t_min"": 200, ""status"": ""extinguished"", ""affected_ha"": 11, ""burned_ha"": 11, ""burning_ha"": 0, ""protected_ha"": 23, ""no_suppression_now_ha"": 48, ""forecast_60_mean_ha"": 11, ""forecast_60_p10_ha"": 11, ""forecast_60_p90_ha"": 11, ""forecast_120_mean_ha"": 11, ""forecast_120_p10_ha"": 11, ""forecast_120_p90_ha"": 11, ""forecast_confidence"": ""high"", ""wind_ms"": 8, ""wind_from_deg"": 260, ""wind_from"": ""W"", ""rh_pct"": 15, ""temp_c"": 32, ""max_intensity_kw_m"": 0, ""units_deployed"": 0, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 6.0, ""head_toward"": ""none"", ""priorities"": [], ""alerts"": []}"
+brief-2033,holdout,2033,simulated (Fireline physics + forecast),"Wildfire incident status at T+220 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 220
+- status: spreading
+- affected_ha: 40
+- burned_ha: 0
+- burning_ha: 40
+- protected_ha: 0
+- no_suppression_now_ha: 40
+- forecast_60_mean_ha: 68
+- forecast_60_p10_ha: 61
+- forecast_60_p90_ha: 78
+- forecast_120_mean_ha: 107
+- forecast_120_p10_ha: 84
+- forecast_120_p90_ha: 145
+- forecast_confidence: medium
+- wind_ms: 8
+- wind_from_deg: 151
+- wind_from: SE
+- rh_pct: 33
+- temp_c: 29
+- max_intensity_kw_m: 2533
+- units_deployed: 0
+- units_total: 4
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: NW
+- priority: Peak intensity 2533 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 47, col 8 (11.3861 N, 76.6184 E)
+- priority: Priority zone 2: row 50, col 14 (11.3834 N, 76.6239 E)
+- priority: Priority zone 3: row 53, col 13 (11.3807 N, 76.6229 E)","SITREP T+220 min. Status: spreading. Affected 40 ha (0 ha burned, 40 ha burning); without suppression it would be 40 ha, so 0 ha are protected so far. Weather: wind 8 m/s from SE (151 deg), RH 33%, 29 C. Fire head moving NW; peak intensity 2533 kW/m. Forecast without further suppression: 68 ha in 60 min (range 61-78), 107 ha in 120 min (range 84-145), confidence medium. Resources: 0 of 4 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 2533 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 47, col 8 (11.3861 N, 76.6184 E); Priority zone 2: row 50, col 14 (11.3834 N, 76.6239 E); Priority zone 3: row 53, col 13 (11.3807 N, 76.6229 E).","{""t_min"": 220, ""status"": ""spreading"", ""affected_ha"": 40, ""burned_ha"": 0, ""burning_ha"": 40, ""protected_ha"": 0, ""no_suppression_now_ha"": 40, ""forecast_60_mean_ha"": 68, ""forecast_60_p10_ha"": 61, ""forecast_60_p90_ha"": 78, ""forecast_120_mean_ha"": 107, ""forecast_120_p10_ha"": 84, ""forecast_120_p90_ha"": 145, ""forecast_confidence"": ""medium"", ""wind_ms"": 8, ""wind_from_deg"": 151, ""wind_from"": ""SE"", ""rh_pct"": 33, ""temp_c"": 29, ""max_intensity_kw_m"": 2533, ""units_deployed"": 0, ""units_total"": 4, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""NW"", ""priorities"": [""Peak intensity 2533 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 47, col 8 (11.3861 N, 76.6184 E)"", ""Priority zone 2: row 50, col 14 (11.3834 N, 76.6239 E)"", ""Priority zone 3: row 53, col 13 (11.3807 N, 76.6229 E)""], ""alerts"": []}"
+brief-2034,holdout,2034,simulated (Fireline physics + forecast),"Wildfire incident status at T+240 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 240
+- status: spreading
+- affected_ha: 121
+- burned_ha: 11
+- burning_ha: 110
+- protected_ha: 0
+- no_suppression_now_ha: 121
+- forecast_60_mean_ha: 198
+- forecast_60_p10_ha: 179
+- forecast_60_p90_ha: 218
+- forecast_120_mean_ha: 303
+- forecast_120_p10_ha: 239
+- forecast_120_p90_ha: 367
+- forecast_confidence: medium
+- wind_ms: 9
+- wind_from_deg: 280
+- wind_from: W
+- rh_pct: 13
+- temp_c: 24
+- max_intensity_kw_m: 3409
+- units_deployed: 0
+- units_total: 2
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: E
+- priority: Peak intensity 3409 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 33, col 31 (11.3986 N, 76.6395 E)
+- priority: Priority zone 2: row 33, col 21 (11.3987 N, 76.6304 E)
+- alert: zone Z5 WARNING ETA 122 min
+- alert: zone Z4 WATCH ETA 174 min
+- alert: zone Z2 WATCH
+- alert: zone Z6 WATCH","SITREP T+240 min. Status: spreading. Affected 121 ha (11 ha burned, 110 ha burning); without suppression it would be 121 ha, so 0 ha are protected so far. Weather: wind 9 m/s from W (280 deg), RH 13%, 24 C. Fire head moving E; peak intensity 3409 kW/m. Forecast without further suppression: 198 ha in 60 min (range 179-218), 303 ha in 120 min (range 239-367), confidence medium. Resources: 0 of 2 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 3409 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 33, col 31 (11.3986 N, 76.6395 E); Priority zone 2: row 33, col 21 (11.3987 N, 76.6304 E). Alerts (simulated): Z5 WARNING; Z4 WATCH; Z2 WATCH; Z6 WATCH.","{""t_min"": 240, ""status"": ""spreading"", ""affected_ha"": 121, ""burned_ha"": 11, ""burning_ha"": 110, ""protected_ha"": 0, ""no_suppression_now_ha"": 121, ""forecast_60_mean_ha"": 198, ""forecast_60_p10_ha"": 179, ""forecast_60_p90_ha"": 218, ""forecast_120_mean_ha"": 303, ""forecast_120_p10_ha"": 239, ""forecast_120_p90_ha"": 367, ""forecast_confidence"": ""medium"", ""wind_ms"": 9, ""wind_from_deg"": 280, ""wind_from"": ""W"", ""rh_pct"": 13, ""temp_c"": 24, ""max_intensity_kw_m"": 3409, ""units_deployed"": 0, ""units_total"": 2, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""E"", ""priorities"": [""Peak intensity 3409 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 33, col 31 (11.3986 N, 76.6395 E)"", ""Priority zone 2: row 33, col 21 (11.3987 N, 76.6304 E)""], ""alerts"": [{""zone"": ""Z5"", ""level"": ""WARNING"", ""eta_min"": 122, ""fire_in_zone"": false}, {""zone"": ""Z4"", ""level"": ""WATCH"", ""eta_min"": 174, ""fire_in_zone"": false}, {""zone"": ""Z2"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}, {""zone"": ""Z6"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2035,holdout,2035,simulated (Fireline physics + forecast),"Wildfire incident status at T+250 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 250
+- status: spreading
+- affected_ha: 136
+- burned_ha: 14
+- burning_ha: 122
+- protected_ha: 0
+- no_suppression_now_ha: 136
+- forecast_60_mean_ha: 223
+- forecast_60_p10_ha: 184
+- forecast_60_p90_ha: 279
+- forecast_120_mean_ha: 326
+- forecast_120_p10_ha: 241
+- forecast_120_p90_ha: 461
+- forecast_confidence: low
+- wind_ms: 9
+- wind_from_deg: 149
+- wind_from: SE
+- rh_pct: 28
+- temp_c: 24
+- max_intensity_kw_m: 3299
+- units_deployed: 2
+- units_total: 2
+- units_reserve: 0
+- water_kl: 0.0
+- head_toward: NW
+- priority: Peak intensity 3299 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 13, col 13 (11.4168 N, 76.6231 E)","SITREP T+250 min. Status: spreading. Affected 136 ha (14 ha burned, 122 ha burning); without suppression it would be 136 ha, so 0 ha are protected so far. Weather: wind 9 m/s from SE (149 deg), RH 28%, 24 C. Fire head moving NW; peak intensity 3299 kW/m. Forecast without further suppression: 223 ha in 60 min (range 184-279), 326 ha in 120 min (range 241-461), confidence low. Resources: 2 of 2 units tasked, 0 in reserve, 0.0 kL water used. Priorities: Peak intensity 3299 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 13, col 13 (11.4168 N, 76.6231 E).","{""t_min"": 250, ""status"": ""spreading"", ""affected_ha"": 136, ""burned_ha"": 14, ""burning_ha"": 122, ""protected_ha"": 0, ""no_suppression_now_ha"": 136, ""forecast_60_mean_ha"": 223, ""forecast_60_p10_ha"": 184, ""forecast_60_p90_ha"": 279, ""forecast_120_mean_ha"": 326, ""forecast_120_p10_ha"": 241, ""forecast_120_p90_ha"": 461, ""forecast_confidence"": ""low"", ""wind_ms"": 9, ""wind_from_deg"": 149, ""wind_from"": ""SE"", ""rh_pct"": 28, ""temp_c"": 24, ""max_intensity_kw_m"": 3299, ""units_deployed"": 2, ""units_total"": 2, ""units_reserve"": 0, ""water_kl"": 0.0, ""head_toward"": ""NW"", ""priorities"": [""Peak intensity 3299 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 13, col 13 (11.4168 N, 76.6231 E)""], ""alerts"": []}"
+brief-2036,holdout,2036,simulated (Fireline physics + forecast),"Wildfire incident status at T+150 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 150
+- status: spreading
+- affected_ha: 52
+- burned_ha: 16
+- burning_ha: 36
+- protected_ha: 6
+- no_suppression_now_ha: 58
+- forecast_60_mean_ha: 77
+- forecast_60_p10_ha: 65
+- forecast_60_p90_ha: 87
+- forecast_120_mean_ha: 108
+- forecast_120_p10_ha: 82
+- forecast_120_p90_ha: 128
+- forecast_confidence: medium
+- wind_ms: 6
+- wind_from_deg: 183
+- wind_from: S
+- rh_pct: 23
+- temp_c: 26
+- max_intensity_kw_m: 2157
+- units_deployed: 1
+- units_total: 3
+- units_reserve: 0
+- water_kl: 4.0
+- head_toward: N
+- priority: Peak intensity 2157 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 6, col 50 (11.4230 N, 76.6571 E)
+- priority: Priority zone 2: row 7, col 46 (11.4221 N, 76.6534 E)
+- priority: Priority zone 3: row 14, col 52 (11.4157 N, 76.6589 E)
+- alert: zone Z1 WATCH","SITREP T+150 min. Status: spreading. Affected 52 ha (16 ha burned, 36 ha burning); without suppression it would be 58 ha, so 6 ha are protected so far. Weather: wind 6 m/s from S (183 deg), RH 23%, 26 C. Fire head moving N; peak intensity 2157 kW/m. Forecast without further suppression: 77 ha in 60 min (range 65-87), 108 ha in 120 min (range 82-128), confidence medium. Resources: 1 of 3 units tasked, 0 in reserve, 4.0 kL water used. Priorities: Peak intensity 2157 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 6, col 50 (11.4230 N, 76.6571 E); Priority zone 2: row 7, col 46 (11.4221 N, 76.6534 E); Priority zone 3: row 14, col 52 (11.4157 N, 76.6589 E). Alerts (simulated): Z1 WATCH.","{""t_min"": 150, ""status"": ""spreading"", ""affected_ha"": 52, ""burned_ha"": 16, ""burning_ha"": 36, ""protected_ha"": 6, ""no_suppression_now_ha"": 58, ""forecast_60_mean_ha"": 77, ""forecast_60_p10_ha"": 65, ""forecast_60_p90_ha"": 87, ""forecast_120_mean_ha"": 108, ""forecast_120_p10_ha"": 82, ""forecast_120_p90_ha"": 128, ""forecast_confidence"": ""medium"", ""wind_ms"": 6, ""wind_from_deg"": 183, ""wind_from"": ""S"", ""rh_pct"": 23, ""temp_c"": 26, ""max_intensity_kw_m"": 2157, ""units_deployed"": 1, ""units_total"": 3, ""units_reserve"": 0, ""water_kl"": 4.0, ""head_toward"": ""N"", ""priorities"": [""Peak intensity 2157 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 6, col 50 (11.4230 N, 76.6571 E)"", ""Priority zone 2: row 7, col 46 (11.4221 N, 76.6534 E)"", ""Priority zone 3: row 14, col 52 (11.4157 N, 76.6589 E)""], ""alerts"": [{""zone"": ""Z1"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2037,holdout,2037,simulated (Fireline physics + forecast),"Wildfire incident status at T+130 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 130
+- status: spreading
+- affected_ha: 47
+- burned_ha: 21
+- burning_ha: 26
+- protected_ha: 19
+- no_suppression_now_ha: 74
+- forecast_60_mean_ha: 96
+- forecast_60_p10_ha: 79
+- forecast_60_p90_ha: 112
+- forecast_120_mean_ha: 148
+- forecast_120_p10_ha: 112
+- forecast_120_p90_ha: 185
+- forecast_confidence: medium
+- wind_ms: 6
+- wind_from_deg: 330
+- wind_from: NW
+- rh_pct: 28
+- temp_c: 25
+- max_intensity_kw_m: 1794
+- units_deployed: 0
+- units_total: 7
+- units_reserve: 0
+- water_kl: 4.0
+- head_toward: SE
+- priority: Peak intensity 1794 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 54, col 48 (11.3796 N, 76.6550 E)
+- priority: Priority zone 2: row 55, col 40 (11.3787 N, 76.6477 E)
+- priority: Priority zone 3: row 52, col 39 (11.3814 N, 76.6468 E)
+- alert: zone Z7 WATCH ETA 220 min
+- alert: zone Z6 WATCH
+- alert: zone Z9 WATCH
+- alert: zone Z10 WATCH
+- alert: zone Z11 WATCH
+- alert: zone Z12 WATCH","SITREP T+130 min. Status: spreading. Affected 47 ha (21 ha burned, 26 ha burning); without suppression it would be 74 ha, so 19 ha are protected so far. Weather: wind 6 m/s from NW (330 deg), RH 28%, 25 C. Fire head moving SE; peak intensity 1794 kW/m. Forecast without further suppression: 96 ha in 60 min (range 79-112), 148 ha in 120 min (range 112-185), confidence medium. Resources: 0 of 7 units tasked, 0 in reserve, 4.0 kL water used. Priorities: Peak intensity 1794 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 54, col 48 (11.3796 N, 76.6550 E); Priority zone 2: row 55, col 40 (11.3787 N, 76.6477 E); Priority zone 3: row 52, col 39 (11.3814 N, 76.6468 E). Alerts (simulated): Z7 WATCH; Z6 WATCH; Z9 WATCH; Z10 WATCH; Z11 WATCH; Z12 WATCH.","{""t_min"": 130, ""status"": ""spreading"", ""affected_ha"": 47, ""burned_ha"": 21, ""burning_ha"": 26, ""protected_ha"": 19, ""no_suppression_now_ha"": 74, ""forecast_60_mean_ha"": 96, ""forecast_60_p10_ha"": 79, ""forecast_60_p90_ha"": 112, ""forecast_120_mean_ha"": 148, ""forecast_120_p10_ha"": 112, ""forecast_120_p90_ha"": 185, ""forecast_confidence"": ""medium"", ""wind_ms"": 6, ""wind_from_deg"": 330, ""wind_from"": ""NW"", ""rh_pct"": 28, ""temp_c"": 25, ""max_intensity_kw_m"": 1794, ""units_deployed"": 0, ""units_total"": 7, ""units_reserve"": 0, ""water_kl"": 4.0, ""head_toward"": ""SE"", ""priorities"": [""Peak intensity 1794 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 54, col 48 (11.3796 N, 76.6550 E)"", ""Priority zone 2: row 55, col 40 (11.3787 N, 76.6477 E)"", ""Priority zone 3: row 52, col 39 (11.3814 N, 76.6468 E)""], ""alerts"": [{""zone"": ""Z7"", ""level"": ""WATCH"", ""eta_min"": 220, ""fire_in_zone"": false}, {""zone"": ""Z6"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}, {""zone"": ""Z9"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}, {""zone"": ""Z10"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}, {""zone"": ""Z11"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}, {""zone"": ""Z12"", ""level"": ""WATCH"", ""eta_min"": null, ""fire_in_zone"": false}]}"
+brief-2038,holdout,2038,simulated (Fireline physics + forecast),"Wildfire incident status at T+290 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 290
+- status: spreading
+- affected_ha: 166
+- burned_ha: 23
+- burning_ha: 143
+- protected_ha: 4
+- no_suppression_now_ha: 170
+- forecast_60_mean_ha: 228
+- forecast_60_p10_ha: 215
+- forecast_60_p90_ha: 240
+- forecast_120_mean_ha: 290
+- forecast_120_p10_ha: 266
+- forecast_120_p90_ha: 321
+- forecast_confidence: high
+- wind_ms: 10
+- wind_from_deg: 82
+- wind_from: E
+- rh_pct: 32
+- temp_c: 24
+- max_intensity_kw_m: 3516
+- units_deployed: 0
+- units_total: 5
+- units_reserve: 0
+- water_kl: 2.0
+- head_toward: W
+- priority: Peak intensity 3516 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 53, col 15 (11.3806 N, 76.6248 E)
+- priority: Priority zone 2: row 62, col 19 (11.3725 N, 76.6284 E)
+- priority: Priority zone 3: row 60, col 26 (11.3743 N, 76.6348 E)","SITREP T+290 min. Status: spreading. Affected 166 ha (23 ha burned, 143 ha burning); without suppression it would be 170 ha, so 4 ha are protected so far. Weather: wind 10 m/s from E (82 deg), RH 32%, 24 C. Fire head moving W; peak intensity 3516 kW/m. Forecast without further suppression: 228 ha in 60 min (range 215-240), 290 ha in 120 min (range 266-321), confidence high. Resources: 0 of 5 units tasked, 0 in reserve, 2.0 kL water used. Priorities: Peak intensity 3516 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 53, col 15 (11.3806 N, 76.6248 E); Priority zone 2: row 62, col 19 (11.3725 N, 76.6284 E); Priority zone 3: row 60, col 26 (11.3743 N, 76.6348 E).","{""t_min"": 290, ""status"": ""spreading"", ""affected_ha"": 166, ""burned_ha"": 23, ""burning_ha"": 143, ""protected_ha"": 4, ""no_suppression_now_ha"": 170, ""forecast_60_mean_ha"": 228, ""forecast_60_p10_ha"": 215, ""forecast_60_p90_ha"": 240, ""forecast_120_mean_ha"": 290, ""forecast_120_p10_ha"": 266, ""forecast_120_p90_ha"": 321, ""forecast_confidence"": ""high"", ""wind_ms"": 10, ""wind_from_deg"": 82, ""wind_from"": ""E"", ""rh_pct"": 32, ""temp_c"": 24, ""max_intensity_kw_m"": 3516, ""units_deployed"": 0, ""units_total"": 5, ""units_reserve"": 0, ""water_kl"": 2.0, ""head_toward"": ""W"", ""priorities"": [""Peak intensity 3516 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 53, col 15 (11.3806 N, 76.6248 E)"", ""Priority zone 2: row 62, col 19 (11.3725 N, 76.6284 E)"", ""Priority zone 3: row 60, col 26 (11.3743 N, 76.6348 E)""], ""alerts"": []}"
+brief-2039,holdout,2039,simulated (Fireline physics + forecast),"Wildfire incident status at T+270 min. Write a concise situation report for the incident commander using ONLY these numbers:
+- t_min: 270
+- status: spreading
+- affected_ha: 141
+- burned_ha: 83
+- burning_ha: 58
+- protected_ha: 1
+- no_suppression_now_ha: 148
+- forecast_60_mean_ha: 145
+- forecast_60_p10_ha: 144
+- forecast_60_p90_ha: 147
+- forecast_120_mean_ha: 147
+- forecast_120_p10_ha: 145
+- forecast_120_p90_ha: 149
+- forecast_confidence: medium
+- wind_ms: 9
+- wind_from_deg: 301
+- wind_from: NW
+- rh_pct: 19
+- temp_c: 31
+- max_intensity_kw_m: 3279
+- units_deployed: 0
+- units_total: 5
+- units_reserve: 0
+- water_kl: 3.5
+- head_toward: SE
+- priority: Peak intensity 3279 kW/m: crews only on flanks/rear and pre-built line
+- priority: Priority zone 1: row 45, col 61 (11.3876 N, 76.6670 E)
+- alert: zone Z7 EVACUATE (fire in zone)
+- alert: zone Z8 EVACUATE (fire in zone)
+- alert: zone Z9 EVACUATE (fire in zone)
+- alert: zone Z10 EVACUATE (fire in zone)
+- alert: zone Z11 EVACUATE (fire in zone)
+- alert: zone Z12 EVACUATE (fire in zone)","SITREP T+270 min. Status: spreading. Affected 141 ha (83 ha burned, 58 ha burning); without suppression it would be 148 ha, so 1 ha are protected so far. Weather: wind 9 m/s from NW (301 deg), RH 19%, 31 C. Fire head moving SE; peak intensity 3279 kW/m. Forecast without further suppression: 145 ha in 60 min (range 144-147), 147 ha in 120 min (range 145-149), confidence medium. Resources: 0 of 5 units tasked, 0 in reserve, 3.5 kL water used. Priorities: Peak intensity 3279 kW/m: crews only on flanks/rear and pre-built line; Priority zone 1: row 45, col 61 (11.3876 N, 76.6670 E). Alerts (simulated): Z7 EVACUATE; Z8 EVACUATE; Z9 EVACUATE; Z10 EVACUATE; Z11 EVACUATE; Z12 EVACUATE.","{""t_min"": 270, ""status"": ""spreading"", ""affected_ha"": 141, ""burned_ha"": 83, ""burning_ha"": 58, ""protected_ha"": 1, ""no_suppression_now_ha"": 148, ""forecast_60_mean_ha"": 145, ""forecast_60_p10_ha"": 144, ""forecast_60_p90_ha"": 147, ""forecast_120_mean_ha"": 147, ""forecast_120_p10_ha"": 145, ""forecast_120_p90_ha"": 149, ""forecast_confidence"": ""medium"", ""wind_ms"": 9, ""wind_from_deg"": 301, ""wind_from"": ""NW"", ""rh_pct"": 19, ""temp_c"": 31, ""max_intensity_kw_m"": 3279, ""units_deployed"": 0, ""units_total"": 5, ""units_reserve"": 0, ""water_kl"": 3.5, ""head_toward"": ""SE"", ""priorities"": [""Peak intensity 3279 kW/m: crews only on flanks/rear and pre-built line"", ""Priority zone 1: row 45, col 61 (11.3876 N, 76.6670 E)""], ""alerts"": [{""zone"": ""Z7"", ""level"": ""EVACUATE"", ""eta_min"": 0, ""fire_in_zone"": true}, {""zone"": ""Z8"", ""level"": ""EVACUATE"", ""eta_min"": 0, ""fire_in_zone"": true}, {""zone"": ""Z9"", ""level"": ""EVACUATE"", ""eta_min"": 0, ""fire_in_zone"": true}, {""zone"": ""Z10"", ""level"": ""EVACUATE"", ""eta_min"": 0, ""fire_in_zone"": true}, {""zone"": ""Z11"", ""level"": ""EVACUATE"", ""eta_min"": 0, ""fire_in_zone"": true}, {""zone"": ""Z12"", ""level"": ""EVACUATE"", ""eta_min"": 0, ""fire_in_zone"": true}]}"

@@ -1,0 +1,98 @@
+# Fireline configuration. Every value marked ESTIMATED is an assumption with a documented range (docs/METHODS.md).
+project: Fireline
+seed: 42
+
+aoi:
+  # Area of interest. Change these (or pass --center) to move the whole system; nothing else is hard-coded.
+  name: "Parsons Valley - Wenlock Downs, Nilgiris"
+  center_lon: 76.640
+  center_lat: 11.400
+  crs: auto            # auto = UTM zone from center longitude (EPSG:32643 for Ooty)
+
+grid:
+  nx: 64
+  ny: 64
+  cell_m: 100.0
+  step_s: 600          # 10-minute reporting step (PDF DC-3)
+
+sources:
+  core_source: public  # switch to "organiser" when the organiser core data is delivered (PDF DC-5)
+  dem: data/raw/dem
+  landcover: data/raw/worldcover
+  firms: data/raw/firms
+  organiser: data/raw/organiser
+
+physics:
+  midflame_wind_factor: 0.4      # ESTIMATED, range 0.3-0.5: 10 m wind -> midflame wind
+  wind_coeff: 0.0012             # ESTIMATED, range 0.0006-0.0024: phi_w = c * U_mid[m/min]^b
+  wind_exp: 1.5                  # ESTIMATED, range 1.3-1.7
+  slope_coeff: 5.0               # ESTIMATED, range 2-10: phi_s = a * tan(slope)^2
+  max_lb_ratio: 5.0
+  heat_content_kj_kg: 18000      # Byram/Rothermel standard low heat content
+  fmc_timelag_h: 1.0             # dead fuel moisture responds with 1-h time lag
+  fireline_breach_kw_m: 4000     # ESTIMATED, range 2000-6000: fires above this cross a 100 m fireline
+  reference_fmc: 0.06
+  max_active_min: 360            # cap on how long one cell keeps spreading (slow fuels)
+
+# WorldCover class -> fuel group. R0 = no-wind, no-slope spread rate at reference moisture (ESTIMATED).
+# wind_sens scales the wind factor: in Rothermel the wind coefficient grows with fuel fineness (surface-area-to-volume),
+# so grass responds more to wind than timber litter. ESTIMATED, range 0.5-4. Missing wind_sens defaults to 1.
+fuels:
+  10: {name: "Tree cover (litter/understory)", burnable: true,  wind_sens: 1.0, r0_m_min: 1.0, load_kg_m2: 2.0, mx: 0.25, residence_min: 60}
+  20: {name: "Shrubland",                      burnable: true,  wind_sens: 1.5, r0_m_min: 1.0, load_kg_m2: 1.5, mx: 0.20, residence_min: 30}
+  30: {name: "Grassland",                      burnable: true,  wind_sens: 3.0, r0_m_min: 2.0, load_kg_m2: 0.4, mx: 0.15, residence_min: 10}
+  40: {name: "Cropland",                       burnable: true,  wind_sens: 2.5, r0_m_min: 0.8, load_kg_m2: 0.5, mx: 0.15, residence_min: 10}
+  50: {name: "Built-up",                       burnable: false, r0_m_min: 0.0, load_kg_m2: 0.0, mx: 0.10, residence_min: 0}
+  60: {name: "Bare / sparse vegetation",       burnable: false, r0_m_min: 0.0, load_kg_m2: 0.0, mx: 0.10, residence_min: 0}
+  70: {name: "Snow and ice",                   burnable: false, r0_m_min: 0.0, load_kg_m2: 0.0, mx: 0.10, residence_min: 0}
+  80: {name: "Permanent water",                burnable: false, r0_m_min: 0.0, load_kg_m2: 0.0, mx: 0.10, residence_min: 0}
+  90: {name: "Herbaceous wetland",             burnable: true,  r0_m_min: 0.3, load_kg_m2: 0.6, mx: 0.35, residence_min: 10}
+  95: {name: "Mangroves",                      burnable: true,  r0_m_min: 0.1, load_kg_m2: 2.0, mx: 0.35, residence_min: 30}
+  100: {name: "Moss and lichen",               burnable: true,  r0_m_min: 0.2, load_kg_m2: 0.2, mx: 0.20, residence_min: 10}
+
+agents:
+  route_safety_min: 30           # routes avoid cells the fire is predicted to reach within 30 min (no-suppression forecast)
+  hazard_penalty: 4.0            # ... by making them 4x slower to cross (soft avoidance; the final approach is allowed)
+  dispatch_delay_min: 60         # ESTIMATED: detection + dispatch time before any unit can act
+  # Capability limits follow the widely used fire-suppression interpretation of fireline intensity
+  # (hand tools < ~350 kW/m, engines < ~1700 kW/m, aircraft above). Values are ESTIMATED inputs, not validated.
+  crew:       {count: 3, speed: tobler, max_kw_m: 350,  line_min_per_cell: 20, cells_before_rest: 6, rest_min: 30}
+  engine:     {count: 2, speed_kmh: 20, max_slope_deg: 15, max_kw_m: 1700, water_l: 2000, water_per_cell_l: 500, refill_min: 30, forest_speed_kmh: 5}
+  helicopter: {count: 1, speed_kmh: 150, max_kw_m: 4000, water_l: 1000, drop_cells: 9, turnaround_min: 20, wet_duration_min: 60}
+
+optimiser:
+  horizon_steps: 6               # forecast horizon for line building (1 h)
+  asset_weight: 0.0              # ha-equivalents per exposed built-up cell; 0.0 = value chosen on tuning seeds 0-19 (scripts/run_experiments.py)
+  vulnerability_asset_weight: 5.0  # weight of exposed built-up cells in the vulnerability MAP (display only, not the planner)
+  safety_margin_min: 10
+  reassign_gain: 1.2             # L3 switches target only if the new score is 20% better
+
+  # Level 4 resource-efficient strategy (docs/METHODS.md). Unit costs are RELATIVE planning weights chosen by the team
+  # (ESTIMATED, not real budgets): roughly crew-hour : engine-hour : helicopter-hour operating cost ordering.
+  unit_cost: {crew: 1.0, engine: 2.0, helicopter: 5.0}
+  l4_target_fraction: 0.9        # smallest fleet that achieves >= 90% of the full fleet's look-ahead protected area
+  l4_lookahead_steps: 18         # 3 h look-ahead rollouts (weather held at the CURRENT forecast: no future leakage)
+  l4_rewind_deg: 30              # re-evaluate the fleet when wind direction changes by >= 30 deg
+  l4_rewind_ms: 3.0              # ... or wind speed by >= 3 m/s
+
+forecast:
+  horizons_min: [10, 30, 60, 120, 240]
+  members: 24                    # ensemble size
+  wind_speed_sd: 0.2             # log-normal multiplicative perturbation (sd of log)
+  wind_dir_sd_deg: 15
+  rh_sd_pct: 4
+  r0_sd: 0.25                    # log-normal multiplier on fuel base spread rate (parameter uncertainty)
+
+containment:
+  quiet_steps: 3                 # spread contained = no new ignitions for 3 consecutive steps (30 min)
+
+scenario:
+  duration_steps: 48             # 8 hours
+  wind_ms: [4.0, 10.0]          # fire-season (Feb-Apr) afternoon ranges, synthetic
+  temp_c: [24.0, 32.0]
+  rh_pct: [12.0, 35.0]
+  wind_shift_prob: 0.5
+
+experiments:
+  tuning_seeds: [0, 20]          # seeds 0-19 only for tuning weights (20 seeds: 10 proved too noisy)
+  eval_seeds: [100, 130]         # seeds 100-129 for final paired evaluation
